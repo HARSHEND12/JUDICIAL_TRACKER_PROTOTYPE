@@ -1,0 +1,501 @@
+cnr_number,case_number,case_type,court_name,petitioner,respondent,filing_date,status,case_stage,next_hearing_date,disposal_date,pendency_days,district,state
+UPAG0000012021,CR/2386/2025,Civil Suit,District Judge Court,Suresh Pandey,Suresh Chauhan,2025-03-04,Pending,Final Hearing,2026-07-28,,475,Agra,Uttar Pradesh
+UPAG0000022018,ARB/3357/2018,Civil Suit,District Judge Court,Deepak Pandey,Rajesh Singh,2018-05-11,Pending,Final Hearing,2026-07-22,,2964,Agra,Uttar Pradesh
+UPAG0000032020,MACT/7024/2024,Matrimonial,ACJM Court-1,Vikram Gupta,Priya Yadav,2024-08-10,Adjourned,Evidence,2026-06-23,,681,Agra,Uttar Pradesh
+UPAG0000042023,ARB/4433/2019,Execution Petition,Civil Judge Senior Division-1,Neha Tiwari,Amit Verma,2019-01-15,Pending,Final Hearing,2026-10-09,,2715,Agra,Uttar Pradesh
+UPAG0000052023,ARB/3250/2018,Arbitration,District Judge Court,Suresh Sharma,Deepak Singh,2018-11-19,Pending,Framing of Issues,2026-09-11,,2772,Agra,Uttar Pradesh
+UPAG0000062024,MAT/7528/2018,Cheque Bounce (Sec 138),District Judge Court,Sunita Gupta,Sunita Yadav,2018-11-23,Pending,Arguments,2026-07-05,,2768,Agra,Uttar Pradesh
+UPAG0000072019,ARB/2903/2025,Matrimonial,Family Court,Neha Singh,Anita Tiwari,2025-07-08,Disposed,Disposed,,2029-08-05,1489,Agra,Uttar Pradesh
+UPAG0000082021,MACT/5413/2022,Matrimonial,Civil Judge Senior Division-1,Priya Sharma,Sunita Mishra,2022-04-04,Order Uploaded,Framing of Issues,2026-09-12,,1540,Agra,Uttar Pradesh
+UPAG0000092023,CR/8279/2018,Criminal Case,ACJM Court-2,Deepak Tiwari,Anita Agarwal,2018-09-29,Reserved for Order,Arguments,2026-09-03,,2823,Agra,Uttar Pradesh
+UPAG0000102024,ARB/6643/2020,Motor Accident Claim,ACJM Court-1,Priya Gupta,Amit Tiwari,2020-10-07,Disposed,Disposed,,2022-06-27,628,Agra,Uttar Pradesh
+UPAG0000112020,MACT/2721/2019,Cheque Bounce (Sec 138),District Judge Court,Rajesh Chauhan,Suresh Mishra,2019-01-08,Pending,Final Hearing,2026-07-07,,2722,Agra,Uttar Pradesh
+UPAG0000122018,MACT/1976/2024,Execution Petition,District Judge Court,Amit Agarwal,Deepak Yadav,2024-09-06,Pending,Evidence,2026-09-01,,654,Agra,Uttar Pradesh
+UPAG0000132022,ARB/3027/2021,Execution Petition,Family Court,Suresh Agarwal,Deepak Pandey,2021-04-17,Pending,Cross Examination,2026-06-23,,1892,Agra,Uttar Pradesh
+UPAG0000142018,ARB/5410/2020,Criminal Case,ACJM Court-2,Ramesh Verma,Sunita Agarwal,2020-03-25,Pending,Arguments,2026-07-13,,2280,Agra,Uttar Pradesh
+UPAG0000152019,MACT/8062/2018,Criminal Case,Civil Judge Senior Division-1,Amit Gupta,Anita Tiwari,2018-08-26,Reserved for Order,Cross Examination,2026-07-03,,2857,Agra,Uttar Pradesh
+UPAG0000162024,CR/8935/2019,Matrimonial,District Judge Court,Neha Singh,Neha Agarwal,2019-11-08,Pending,Final Hearing,2026-09-08,,2418,Agra,Uttar Pradesh
+UPAG0000172025,CS/4161/2025,Motor Accident Claim,Civil Judge Senior Division-2,Suresh Yadav,Ramesh Chauhan,2025-07-14,Pending,Cross Examination,2026-10-16,,343,Agra,Uttar Pradesh
+UPAG0000182018,CR/1204/2020,Arbitration,Civil Judge Senior Division-1,Sunita Verma,Amit Singh,2020-07-31,Pending,Framing of Issues,2026-07-02,,2152,Agra,Uttar Pradesh
+UPAG0000192025,CR/7849/2025,Execution Petition,ACJM Court-2,Priya Verma,Suresh Mishra,2025-07-03,Pending,Framing of Issues,2026-07-09,,354,Agra,Uttar Pradesh
+UPAG0000202018,MACT/1712/2022,Execution Petition,Civil Judge Senior Division-1,Rajesh Yadav,Suresh Singh,2022-10-01,Pending,Arguments,2026-09-24,,1360,Agra,Uttar Pradesh
+UPAG0000212020,MAT/7679/2020,Arbitration,Civil Judge Senior Division-2,Suresh Tiwari,Amit Verma,2020-02-19,Pending,Evidence,2026-08-16,,2315,Agra,Uttar Pradesh
+UPAG0000222021,CR/6758/2025,Arbitration,ACJM Court-2,Kavita Singh,Rajesh Sharma,2025-04-25,Adjourned,Arguments,2026-07-04,,423,Agra,Uttar Pradesh
+UPAG0000232025,MAT/7030/2022,Civil Suit,District Judge Court,Neha Pandey,Deepak Tiwari,2022-04-02,Order Uploaded,Arguments,2026-07-26,,1542,Agra,Uttar Pradesh
+UPAG0000242018,MACT/5238/2020,Matrimonial,Civil Judge Senior Division-1,Ramesh Chauhan,Kavita Pandey,2020-02-17,Pending,Cross Examination,2026-06-30,,2317,Agra,Uttar Pradesh
+UPAG0000252020,CS/9849/2019,Civil Suit,Civil Judge Senior Division-1,Deepak Singh,Rajesh Verma,2019-10-07,Order Uploaded,Cross Examination,2026-07-03,,2450,Agra,Uttar Pradesh
+UPAG0000262019,EX/9662/2020,Arbitration,Family Court,Amit Yadav,Vikram Singh,2020-10-05,Disposed,Disposed,,2024-06-24,1358,Agra,Uttar Pradesh
+UPAG0000272024,CR/5015/2025,Motor Accident Claim,ACJM Court-2,Sunita Verma,Ramesh Tiwari,2025-07-06,Pending,Cross Examination,2026-07-26,,351,Agra,Uttar Pradesh
+UPAG0000282022,CR/5818/2024,Civil Suit,Civil Judge Senior Division-1,Priya Yadav,Vikram Gupta,2024-04-25,Pending,Final Hearing,2026-07-20,,788,Agra,Uttar Pradesh
+UPAG0000292018,MACT/9186/2024,Motor Accident Claim,ACJM Court-1,Deepak Verma,Anita Agarwal,2024-02-04,Pending,Evidence,2026-10-04,,869,Agra,Uttar Pradesh
+UPAG0000302022,ARB/3550/2019,Motor Accident Claim,District Judge Court,Sunita Singh,Deepak Agarwal,2019-03-15,Disposed,Disposed,,2020-12-21,647,Agra,Uttar Pradesh
+UPAG0000312018,CS/7039/2023,Execution Petition,ACJM Court-1,Ramesh Sharma,Sunita Gupta,2023-09-02,Pending,Admission/Denial,2026-10-17,,1024,Agra,Uttar Pradesh
+UPAG0000322024,ARB/258/2020,Criminal Case,Civil Judge Senior Division-1,Suresh Gupta,Amit Sharma,2020-12-08,Disposed,Disposed,,2024-04-10,1219,Agra,Uttar Pradesh
+UPAG0000332020,CS/5150/2022,Arbitration,ACJM Court-1,Ramesh Yadav,Priya Singh,2022-02-21,Disposed,Disposed,,2024-10-18,970,Agra,Uttar Pradesh
+UPAG0000342024,ARB/2632/2025,Civil Suit,Civil Judge Senior Division-2,Anita Gupta,Rajesh Sharma,2025-06-24,Pending,Arguments,2026-09-02,,363,Agra,Uttar Pradesh
+UPAG0000352021,MAT/2708/2021,Cheque Bounce (Sec 138),District Judge Court,Suresh Mishra,Ramesh Tiwari,2021-09-22,Order Uploaded,Arguments,2026-10-03,,1734,Agra,Uttar Pradesh
+UPAG0000362022,CC/3828/2020,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Ramesh Singh,Rajesh Yadav,2020-03-28,Reserved for Order,Framing of Issues,2026-08-06,,2277,Agra,Uttar Pradesh
+UPAG0000372024,MACT/8885/2018,Cheque Bounce (Sec 138),ACJM Court-1,Ramesh Verma,Vikram Gupta,2018-10-12,Pending,Cross Examination,2026-09-13,,2810,Agra,Uttar Pradesh
+UPAG0000382023,MACT/5239/2020,Civil Suit,ACJM Court-2,Pooja Pandey,Suresh Mishra,2020-12-23,Pending,Cross Examination,2026-08-17,,2007,Agra,Uttar Pradesh
+UPAG0000392018,ARB/8921/2020,Matrimonial,District Judge Court,Neha Singh,Sunita Mishra,2020-02-18,Pending,Evidence,2026-08-17,,2316,Agra,Uttar Pradesh
+UPAG0000402019,MACT/5020/2025,Matrimonial,Family Court,Vikram Mishra,Sunita Mishra,2025-06-13,Disposed,Disposed,,2029-05-31,1448,Agra,Uttar Pradesh
+UPAG0000412024,MACT/6311/2025,Matrimonial,District Judge Court,Neha Gupta,Pooja Chauhan,2025-10-26,Disposed,Disposed,,2027-02-20,482,Agra,Uttar Pradesh
+UPAG0000422022,MAT/3543/2021,Execution Petition,ACJM Court-2,Pooja Chauhan,Deepak Yadav,2021-05-17,Pending,Final Hearing,2026-06-23,,1862,Agra,Uttar Pradesh
+UPAG0000432025,CC/2880/2022,Execution Petition,District Judge Court,Suresh Agarwal,Amit Chauhan,2022-12-15,Disposed,Disposed,,2026-01-24,1136,Agra,Uttar Pradesh
+UPAG0000442021,MACT/5185/2021,Civil Suit,Civil Judge Senior Division-2,Priya Gupta,Ramesh Sharma,2021-10-04,Adjourned,Arguments,2026-09-27,,1722,Agra,Uttar Pradesh
+UPAG0000452025,EX/9531/2023,Arbitration,Civil Judge Senior Division-2,Neha Mishra,Kavita Mishra,2023-05-01,Adjourned,Arguments,2026-07-02,,1148,Agra,Uttar Pradesh
+UPAG0000462019,CC/7065/2019,Motor Accident Claim,Civil Judge Senior Division-2,Anita Pandey,Kavita Sharma,2019-08-28,Disposed,Disposed,,2024-02-10,1627,Agra,Uttar Pradesh
+UPAG0000472025,CR/7712/2024,Criminal Case,District Judge Court,Amit Pandey,Pooja Yadav,2024-04-02,Reserved for Order,Final Hearing,2026-07-08,,811,Agra,Uttar Pradesh
+UPAG0000482024,CC/9076/2024,Cheque Bounce (Sec 138),ACJM Court-2,Anita Tiwari,Kavita Agarwal,2024-11-14,Disposed,Disposed,,2027-12-12,1123,Agra,Uttar Pradesh
+UPAG0000492025,MACT/4019/2020,Cheque Bounce (Sec 138),ACJM Court-1,Kavita Verma,Neha Agarwal,2020-10-09,Disposed,Disposed,,2025-04-24,1658,Agra,Uttar Pradesh
+UPAG0000502019,CR/2571/2020,Matrimonial,Civil Judge Senior Division-2,Rajesh Gupta,Neha Singh,2020-08-18,Pending,Evidence,2026-10-15,,2134,Agra,Uttar Pradesh
+UPAG0000512024,CS/3488/2022,Execution Petition,ACJM Court-2,Rajesh Chauhan,Neha Sharma,2022-08-27,Pending,Cross Examination,2026-08-21,,1395,Agra,Uttar Pradesh
+UPAG0000522022,CC/6489/2022,Execution Petition,ACJM Court-2,Amit Pandey,Pooja Singh,2022-04-08,Pending,Final Hearing,2026-08-07,,1536,Agra,Uttar Pradesh
+UPAG0000532024,MAT/6724/2020,Matrimonial,District Judge Court,Anita Tiwari,Anita Chauhan,2020-06-17,Pending,Cross Examination,2026-06-26,,2196,Agra,Uttar Pradesh
+UPAG0000542018,CS/7122/2018,Execution Petition,Civil Judge Senior Division-2,Kavita Gupta,Ramesh Agarwal,2018-04-21,Disposed,Disposed,,2022-04-07,1447,Agra,Uttar Pradesh
+UPAG0000552023,CC/6311/2022,Matrimonial,ACJM Court-1,Rajesh Agarwal,Suresh Tiwari,2022-04-02,Pending,Evidence,2026-08-03,,1542,Agra,Uttar Pradesh
+UPAG0000562021,MACT/1224/2024,Civil Suit,District Judge Court,Ramesh Sharma,Priya Singh,2024-01-19,Order Uploaded,Evidence,2026-08-06,,885,Agra,Uttar Pradesh
+UPAG0000572019,ARB/3671/2024,Criminal Case,ACJM Court-2,Neha Agarwal,Sunita Gupta,2024-12-19,Pending,Cross Examination,2026-08-22,,550,Agra,Uttar Pradesh
+UPAG0000582020,MAT/1871/2024,Motor Accident Claim,Family Court,Ramesh Agarwal,Pooja Mishra,2024-10-23,Disposed,Disposed,,2029-06-01,1682,Agra,Uttar Pradesh
+UPAG0000592021,CS/5041/2022,Motor Accident Claim,District Judge Court,Pooja Verma,Pooja Sharma,2022-06-13,Pending,Framing of Issues,2026-09-06,,1470,Agra,Uttar Pradesh
+UPAG0000602023,CS/6982/2023,Execution Petition,ACJM Court-2,Suresh Mishra,Sunita Tiwari,2023-12-23,Disposed,Disposed,,2024-08-10,231,Agra,Uttar Pradesh
+UPAG0000612022,ARB/8917/2025,Criminal Case,ACJM Court-2,Kavita Mishra,Neha Chauhan,2025-12-07,Pending,Framing of Issues,2026-09-24,,197,Agra,Uttar Pradesh
+UPAG0000622019,MAT/7485/2021,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Kavita Chauhan,Pooja Mishra,2021-08-13,Pending,Framing of Issues,2026-10-20,,1774,Agra,Uttar Pradesh
+UPAG0000632025,CR/5913/2018,Execution Petition,ACJM Court-1,Sunita Agarwal,Pooja Agarwal,2018-04-28,Reserved for Order,Cross Examination,2026-07-16,,2977,Agra,Uttar Pradesh
+UPAG0000642021,MACT/6758/2018,Arbitration,ACJM Court-2,Amit Singh,Neha Tiwari,2018-02-11,Order Uploaded,Admission/Denial,2026-07-03,,3053,Agra,Uttar Pradesh
+UPAG0000652019,MAT/3730/2025,Execution Petition,ACJM Court-2,Neha Singh,Vikram Chauhan,2025-12-25,Pending,Framing of Issues,2026-06-25,,179,Agra,Uttar Pradesh
+UPAG0000662023,MAT/7534/2023,Arbitration,ACJM Court-1,Vikram Agarwal,Priya Verma,2023-04-23,Pending,Admission/Denial,2026-08-16,,1156,Agra,Uttar Pradesh
+UPAG0000672020,CR/3645/2020,Matrimonial,District Judge Court,Kavita Agarwal,Neha Chauhan,2020-02-28,Pending,Cross Examination,2026-08-30,,2306,Agra,Uttar Pradesh
+UPAG0000682021,MAT/3827/2024,Matrimonial,ACJM Court-1,Anita Agarwal,Ramesh Pandey,2024-09-10,Order Uploaded,Arguments,2026-10-07,,650,Agra,Uttar Pradesh
+UPAG0000692022,MACT/2168/2021,Civil Suit,District Judge Court,Kavita Verma,Ramesh Chauhan,2021-01-28,Order Uploaded,Framing of Issues,2026-09-01,,1971,Agra,Uttar Pradesh
+UPAG0000702018,MAT/7927/2023,Execution Petition,Civil Judge Senior Division-1,Suresh Mishra,Kavita Verma,2023-04-07,Pending,Cross Examination,2026-07-16,,1172,Agra,Uttar Pradesh
+UPAG0000712022,CS/4166/2025,Motor Accident Claim,Civil Judge Senior Division-1,Amit Mishra,Pooja Chauhan,2025-01-22,Pending,Cross Examination,2026-07-12,,516,Agra,Uttar Pradesh
+UPAG0000722025,MAT/9742/2020,Cheque Bounce (Sec 138),ACJM Court-2,Vikram Chauhan,Pooja Sharma,2020-07-13,Pending,Cross Examination,2026-08-19,,2170,Agra,Uttar Pradesh
+UPAG0000732022,MACT/1430/2019,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Priya Gupta,Amit Verma,2019-02-11,Pending,Arguments,2026-07-20,,2688,Agra,Uttar Pradesh
+UPAG0000742025,MAT/634/2018,Execution Petition,Civil Judge Senior Division-2,Vikram Agarwal,Neha Tiwari,2018-01-11,Pending,Evidence,2026-09-07,,3084,Agra,Uttar Pradesh
+UPAG0000752021,EX/1980/2025,Criminal Case,Family Court,Priya Gupta,Vikram Gupta,2025-09-16,Reserved for Order,Evidence,2026-10-01,,279,Agra,Uttar Pradesh
+UPAG0000762022,EX/2137/2018,Criminal Case,ACJM Court-2,Neha Agarwal,Neha Mishra,2018-09-02,Adjourned,Framing of Issues,2026-09-07,,2850,Agra,Uttar Pradesh
+UPAG0000772018,EX/5380/2023,Arbitration,Family Court,Vikram Sharma,Suresh Singh,2023-08-12,Pending,Admission/Denial,2026-07-03,,1045,Agra,Uttar Pradesh
+UPAG0000782022,ARB/759/2024,Arbitration,Civil Judge Senior Division-2,Kavita Pandey,Deepak Tiwari,2024-06-14,Order Uploaded,Framing of Issues,2026-09-28,,738,Agra,Uttar Pradesh
+UPAG0000792025,CS/7800/2020,Arbitration,ACJM Court-1,Rajesh Yadav,Sunita Verma,2020-01-14,Pending,Arguments,2026-10-05,,2351,Agra,Uttar Pradesh
+UPAG0000802024,CC/9112/2021,Execution Petition,Civil Judge Senior Division-1,Kavita Verma,Sunita Agarwal,2021-09-12,Disposed,Disposed,,2023-07-24,680,Agra,Uttar Pradesh
+UPAG0000812018,MACT/8989/2021,Civil Suit,ACJM Court-2,Rajesh Sharma,Priya Pandey,2021-08-17,Order Uploaded,Framing of Issues,2026-08-13,,1770,Agra,Uttar Pradesh
+UPAG0000822018,CR/4475/2024,Cheque Bounce (Sec 138),Family Court,Anita Agarwal,Kavita Tiwari,2024-12-25,Pending,Evidence,2026-08-18,,544,Agra,Uttar Pradesh
+UPAG0000832020,MAT/9124/2018,Motor Accident Claim,Civil Judge Senior Division-1,Amit Mishra,Suresh Singh,2018-04-29,Disposed,Disposed,,2019-11-30,580,Agra,Uttar Pradesh
+UPAG0000842020,EX/4881/2019,Execution Petition,Family Court,Neha Agarwal,Rajesh Tiwari,2019-04-10,Order Uploaded,Final Hearing,2026-09-13,,2630,Agra,Uttar Pradesh
+UPAG0000852021,ARB/8427/2020,Execution Petition,District Judge Court,Anita Verma,Vikram Mishra,2020-09-25,Disposed,Disposed,,2023-02-17,875,Agra,Uttar Pradesh
+UPAG0000862018,MAT/4991/2021,Cheque Bounce (Sec 138),Family Court,Pooja Tiwari,Anita Tiwari,2021-10-24,Pending,Cross Examination,2026-10-06,,1702,Agra,Uttar Pradesh
+UPAG0000872024,EX/5372/2023,Matrimonial,Civil Judge Senior Division-2,Neha Singh,Pooja Mishra,2023-06-07,Pending,Arguments,2026-09-28,,1111,Agra,Uttar Pradesh
+UPAG0000882024,EX/2592/2022,Civil Suit,ACJM Court-2,Ramesh Gupta,Amit Chauhan,2022-08-10,Pending,Framing of Issues,2026-08-22,,1412,Agra,Uttar Pradesh
+UPAG0000892025,CS/2461/2019,Cheque Bounce (Sec 138),ACJM Court-2,Deepak Gupta,Suresh Tiwari,2019-02-16,Adjourned,Framing of Issues,2026-07-05,,2683,Agra,Uttar Pradesh
+UPAG0000902019,CC/5483/2021,Arbitration,District Judge Court,Amit Mishra,Sunita Tiwari,2021-10-18,Disposed,Disposed,,2025-09-07,1420,Agra,Uttar Pradesh
+UPAG0000912022,CR/1580/2024,Civil Suit,ACJM Court-2,Suresh Verma,Kavita Gupta,2024-01-26,Disposed,Disposed,,2025-08-18,570,Agra,Uttar Pradesh
+UPAG0000922023,CC/1019/2025,Matrimonial,ACJM Court-1,Sunita Yadav,Rajesh Gupta,2025-10-13,Reserved for Order,Arguments,2026-06-28,,252,Agra,Uttar Pradesh
+UPAG0000932020,CR/2968/2023,Execution Petition,Civil Judge Senior Division-1,Pooja Mishra,Pooja Singh,2023-12-16,Disposed,Disposed,,2028-08-24,1713,Agra,Uttar Pradesh
+UPAG0000942022,EX/4283/2023,Arbitration,District Judge Court,Ramesh Tiwari,Vikram Pandey,2023-08-01,Pending,Arguments,2026-08-21,,1056,Agra,Uttar Pradesh
+UPAG0000952022,MACT/7051/2018,Execution Petition,District Judge Court,Vikram Tiwari,Vikram Singh,2018-10-30,Order Uploaded,Final Hearing,2026-09-06,,2792,Agra,Uttar Pradesh
+UPAG0000962023,ARB/4947/2023,Civil Suit,District Judge Court,Vikram Sharma,Deepak Mishra,2023-06-03,Pending,Framing of Issues,2026-09-04,,1115,Agra,Uttar Pradesh
+UPAG0000972018,ARB/8238/2018,Arbitration,ACJM Court-1,Priya Chauhan,Sunita Singh,2018-02-03,Reserved for Order,Admission/Denial,2026-09-30,,3061,Agra,Uttar Pradesh
+UPAG0000982020,MACT/1691/2020,Arbitration,District Judge Court,Deepak Sharma,Vikram Tiwari,2020-02-18,Pending,Evidence,2026-09-27,,2316,Agra,Uttar Pradesh
+UPAG0000992022,MAT/6907/2024,Matrimonial,Civil Judge Senior Division-2,Priya Gupta,Amit Yadav,2024-07-01,Disposed,Disposed,,2025-04-01,274,Agra,Uttar Pradesh
+UPAG0001002020,MAT/7994/2023,Arbitration,ACJM Court-1,Neha Yadav,Suresh Tiwari,2023-12-15,Reserved for Order,Evidence,2026-10-07,,920,Agra,Uttar Pradesh
+UPAG0001012024,CC/9231/2019,Cheque Bounce (Sec 138),ACJM Court-1,Suresh Mishra,Ramesh Agarwal,2019-07-31,Order Uploaded,Cross Examination,2026-10-11,,2518,Agra,Uttar Pradesh
+UPAG0001022022,ARB/6342/2019,Execution Petition,District Judge Court,Sunita Verma,Deepak Singh,2019-05-22,Pending,Final Hearing,2026-09-26,,2588,Agra,Uttar Pradesh
+UPAG0001032023,ARB/3726/2018,Arbitration,District Judge Court,Suresh Tiwari,Neha Agarwal,2018-04-13,Reserved for Order,Admission/Denial,2026-09-02,,2992,Agra,Uttar Pradesh
+UPAG0001042022,EX/2002/2022,Civil Suit,Civil Judge Senior Division-1,Priya Pandey,Anita Mishra,2022-07-31,Pending,Final Hearing,2026-06-27,,1422,Agra,Uttar Pradesh
+UPAG0001052024,ARB/2631/2022,Motor Accident Claim,ACJM Court-2,Deepak Verma,Kavita Chauhan,2022-02-28,Order Uploaded,Final Hearing,2026-09-20,,1575,Agra,Uttar Pradesh
+UPAG0001062025,EX/3968/2021,Civil Suit,ACJM Court-1,Suresh Yadav,Amit Yadav,2021-02-19,Disposed,Disposed,,2022-08-07,534,Agra,Uttar Pradesh
+UPAG0001072025,CS/3575/2018,Execution Petition,District Judge Court,Deepak Chauhan,Ramesh Sharma,2018-09-06,Pending,Framing of Issues,2026-07-08,,2846,Agra,Uttar Pradesh
+UPAG0001082019,CC/9180/2020,Criminal Case,Civil Judge Senior Division-2,Pooja Singh,Priya Yadav,2020-09-24,Adjourned,Arguments,2026-07-19,,2097,Agra,Uttar Pradesh
+UPAG0001092020,ARB/4206/2024,Civil Suit,Civil Judge Senior Division-2,Suresh Sharma,Anita Sharma,2024-09-07,Pending,Framing of Issues,2026-07-11,,653,Agra,Uttar Pradesh
+UPAG0001102022,CS/2176/2020,Arbitration,District Judge Court,Rajesh Pandey,Suresh Verma,2020-09-01,Pending,Final Hearing,2026-07-15,,2120,Agra,Uttar Pradesh
+UPAG0001112019,EX/8354/2023,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Pooja Sharma,Neha Pandey,2023-01-11,Pending,Framing of Issues,2026-09-06,,1258,Agra,Uttar Pradesh
+UPAG0001122025,CC/6680/2023,Motor Accident Claim,ACJM Court-2,Deepak Verma,Kavita Tiwari,2023-02-20,Order Uploaded,Evidence,2026-06-30,,1218,Agra,Uttar Pradesh
+UPAG0001132020,MAT/9690/2018,Matrimonial,Family Court,Neha Yadav,Rajesh Chauhan,2018-11-27,Disposed,Disposed,,2019-07-09,224,Agra,Uttar Pradesh
+UPAG0001142024,CS/1974/2023,Matrimonial,District Judge Court,Deepak Pandey,Neha Singh,2023-12-14,Pending,Final Hearing,2026-09-08,,921,Agra,Uttar Pradesh
+UPAG0001152025,EX/6915/2023,Criminal Case,District Judge Court,Suresh Yadav,Rajesh Yadav,2023-01-24,Pending,Admission/Denial,2026-10-06,,1245,Agra,Uttar Pradesh
+UPAG0001162025,CS/1594/2020,Matrimonial,Civil Judge Senior Division-1,Suresh Mishra,Suresh Yadav,2020-11-10,Order Uploaded,Arguments,2026-09-18,,2050,Agra,Uttar Pradesh
+UPAG0001172023,MACT/2102/2024,Civil Suit,ACJM Court-2,Sunita Mishra,Neha Sharma,2024-03-28,Disposed,Disposed,,2027-08-20,1240,Agra,Uttar Pradesh
+UPAG0001182021,CR/8000/2021,Arbitration,Civil Judge Senior Division-2,Suresh Yadav,Amit Yadav,2021-03-24,Pending,Evidence,2026-07-06,,1916,Agra,Uttar Pradesh
+UPAG0001192018,ARB/4481/2021,Arbitration,Civil Judge Senior Division-1,Anita Agarwal,Neha Agarwal,2021-02-15,Pending,Framing of Issues,2026-08-16,,1953,Agra,Uttar Pradesh
+UPAG0001202024,CS/2424/2021,Civil Suit,District Judge Court,Deepak Sharma,Suresh Pandey,2021-12-08,Pending,Arguments,2026-07-11,,1657,Agra,Uttar Pradesh
+UPAG0001212023,MAT/5414/2022,Execution Petition,Family Court,Pooja Verma,Ramesh Gupta,2022-03-21,Pending,Arguments,2026-07-13,,1554,Agra,Uttar Pradesh
+UPAG0001222025,MACT/7047/2024,Civil Suit,ACJM Court-2,Pooja Tiwari,Rajesh Agarwal,2024-12-05,Disposed,Disposed,,2026-09-13,647,Agra,Uttar Pradesh
+UPAG0001232024,CS/4740/2020,Cheque Bounce (Sec 138),District Judge Court,Deepak Chauhan,Kavita Pandey,2020-06-01,Pending,Admission/Denial,2026-08-06,,2212,Agra,Uttar Pradesh
+UPAG0001242018,CS/3449/2021,Civil Suit,ACJM Court-1,Priya Gupta,Vikram Agarwal,2021-06-17,Pending,Framing of Issues,2026-09-07,,1831,Agra,Uttar Pradesh
+UPAG0001252020,CR/6329/2019,Civil Suit,Family Court,Neha Singh,Amit Pandey,2019-05-07,Pending,Admission/Denial,2026-08-17,,2603,Agra,Uttar Pradesh
+UPAG0001262018,EX/407/2021,Civil Suit,ACJM Court-2,Suresh Yadav,Pooja Mishra,2021-12-21,Pending,Cross Examination,2026-09-25,,1644,Agra,Uttar Pradesh
+UPAG0001272019,EX/441/2022,Motor Accident Claim,ACJM Court-1,Anita Chauhan,Kavita Yadav,2022-07-15,Disposed,Disposed,,2024-05-27,682,Agra,Uttar Pradesh
+UPAG0001282024,ARB/6660/2018,Execution Petition,Family Court,Suresh Mishra,Vikram Yadav,2018-12-27,Adjourned,Arguments,2026-07-24,,2734,Agra,Uttar Pradesh
+UPAG0001292019,ARB/8455/2021,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Sunita Yadav,Neha Gupta,2021-09-26,Pending,Arguments,2026-08-27,,1730,Agra,Uttar Pradesh
+UPAG0001302020,CC/1334/2019,Criminal Case,Civil Judge Senior Division-2,Deepak Tiwari,Kavita Chauhan,2019-02-26,Pending,Cross Examination,2026-07-15,,2673,Agra,Uttar Pradesh
+UPAG0001312023,CC/5279/2023,Motor Accident Claim,Civil Judge Senior Division-2,Kavita Verma,Kavita Tiwari,2023-01-13,Reserved for Order,Admission/Denial,2026-09-03,,1256,Agra,Uttar Pradesh
+UPAG0001322023,ARB/1315/2021,Cheque Bounce (Sec 138),ACJM Court-1,Kavita Tiwari,Ramesh Sharma,2021-05-25,Pending,Framing of Issues,2026-06-30,,1854,Agra,Uttar Pradesh
+UPAG0001332024,EX/9608/2021,Civil Suit,Family Court,Neha Sharma,Kavita Chauhan,2021-03-21,Disposed,Disposed,,2021-12-20,274,Agra,Uttar Pradesh
+UPAG0001342020,CS/7481/2025,Criminal Case,Civil Judge Senior Division-1,Sunita Verma,Amit Gupta,2025-04-23,Pending,Evidence,2026-08-22,,425,Agra,Uttar Pradesh
+UPAG0001352020,MAT/6208/2020,Motor Accident Claim,ACJM Court-1,Rajesh Mishra,Sunita Chauhan,2020-10-11,Pending,Evidence,2026-08-18,,2080,Agra,Uttar Pradesh
+UPAG0001362019,ARB/6433/2025,Motor Accident Claim,ACJM Court-1,Vikram Chauhan,Anita Yadav,2025-01-28,Pending,Evidence,2026-08-04,,510,Agra,Uttar Pradesh
+UPAG0001372022,MACT/6521/2024,Motor Accident Claim,Civil Judge Senior Division-2,Pooja Verma,Vikram Pandey,2024-07-14,Pending,Final Hearing,2026-08-06,,708,Agra,Uttar Pradesh
+UPAG0001382019,MACT/7037/2025,Cheque Bounce (Sec 138),Family Court,Sunita Sharma,Sunita Agarwal,2025-03-20,Pending,Arguments,2026-07-09,,459,Agra,Uttar Pradesh
+UPAG0001392021,CR/2353/2020,Matrimonial,Civil Judge Senior Division-2,Suresh Agarwal,Suresh Pandey,2020-05-27,Order Uploaded,Cross Examination,2026-08-24,,2217,Agra,Uttar Pradesh
+UPAG0001402020,ARB/6272/2023,Civil Suit,Civil Judge Senior Division-2,Anita Gupta,Neha Chauhan,2023-11-27,Disposed,Disposed,,2028-06-12,1659,Agra,Uttar Pradesh
+UPAG0001412023,MACT/3991/2019,Motor Accident Claim,ACJM Court-2,Pooja Agarwal,Neha Tiwari,2019-11-10,Pending,Arguments,2026-08-14,,2416,Agra,Uttar Pradesh
+UPAG0001422025,CC/3278/2023,Criminal Case,ACJM Court-1,Deepak Chauhan,Kavita Tiwari,2023-12-28,Pending,Framing of Issues,2026-10-04,,907,Agra,Uttar Pradesh
+UPAG0001432021,CC/2367/2022,Arbitration,ACJM Court-1,Ramesh Tiwari,Sunita Pandey,2022-04-14,Pending,Evidence,2026-07-13,,1530,Agra,Uttar Pradesh
+UPAG0001442022,CS/2726/2025,Cheque Bounce (Sec 138),ACJM Court-1,Kavita Pandey,Anita Mishra,2025-12-23,Pending,Evidence,2026-07-08,,181,Agra,Uttar Pradesh
+UPAG0001452018,EX/972/2020,Cheque Bounce (Sec 138),ACJM Court-2,Amit Yadav,Priya Mishra,2020-06-28,Pending,Evidence,2026-08-06,,2185,Agra,Uttar Pradesh
+UPAG0001462019,CC/5593/2022,Criminal Case,Civil Judge Senior Division-2,Anita Sharma,Vikram Tiwari,2022-03-16,Pending,Admission/Denial,2026-10-20,,1559,Agra,Uttar Pradesh
+UPAG0001472018,CS/411/2019,Cheque Bounce (Sec 138),ACJM Court-1,Priya Gupta,Amit Chauhan,2019-07-23,Disposed,Disposed,,2022-04-26,1008,Agra,Uttar Pradesh
+UPAG0001482021,MAT/2096/2023,Execution Petition,Civil Judge Senior Division-1,Priya Mishra,Deepak Chauhan,2023-12-02,Pending,Final Hearing,2026-07-29,,933,Agra,Uttar Pradesh
+UPAG0001492018,MACT/8543/2018,Civil Suit,Family Court,Priya Gupta,Vikram Mishra,2018-09-15,Adjourned,Evidence,2026-08-25,,2837,Agra,Uttar Pradesh
+UPAG0001502020,MACT/1502/2024,Matrimonial,Family Court,Sunita Verma,Amit Pandey,2024-11-23,Pending,Cross Examination,2026-08-15,,576,Agra,Uttar Pradesh
+UPAG0001512025,CS/6438/2023,Arbitration,ACJM Court-1,Vikram Sharma,Sunita Verma,2023-09-11,Pending,Framing of Issues,2026-10-12,,1015,Agra,Uttar Pradesh
+UPAG0001522023,CR/826/2020,Motor Accident Claim,ACJM Court-1,Amit Yadav,Deepak Gupta,2020-09-14,Disposed,Disposed,,2021-07-13,302,Agra,Uttar Pradesh
+UPAG0001532020,CC/2309/2025,Execution Petition,Civil Judge Senior Division-1,Neha Tiwari,Ramesh Agarwal,2025-09-05,Order Uploaded,Arguments,2026-08-23,,290,Agra,Uttar Pradesh
+UPAG0001542023,MAT/8544/2018,Cheque Bounce (Sec 138),ACJM Court-2,Amit Tiwari,Vikram Sharma,2018-06-29,Pending,Admission/Denial,2026-06-28,,2915,Agra,Uttar Pradesh
+UPAG0001552018,CC/5538/2020,Matrimonial,ACJM Court-1,Suresh Yadav,Rajesh Mishra,2020-02-22,Pending,Admission/Denial,2026-09-30,,2312,Agra,Uttar Pradesh
+UPAG0001562025,MACT/8251/2022,Execution Petition,ACJM Court-1,Amit Agarwal,Suresh Mishra,2022-12-07,Pending,Evidence,2026-07-16,,1293,Agra,Uttar Pradesh
+UPAG0001572022,MAT/1780/2022,Arbitration,Civil Judge Senior Division-1,Sunita Agarwal,Vikram Tiwari,2022-10-30,Order Uploaded,Cross Examination,2026-07-16,,1331,Agra,Uttar Pradesh
+UPAG0001582025,CS/5876/2022,Criminal Case,Family Court,Rajesh Agarwal,Deepak Sharma,2022-10-12,Disposed,Disposed,,2024-12-29,809,Agra,Uttar Pradesh
+UPAG0001592020,CS/2439/2018,Motor Accident Claim,Family Court,Deepak Tiwari,Ramesh Gupta,2018-11-04,Disposed,Disposed,,2021-02-15,834,Agra,Uttar Pradesh
+UPAG0001602023,EX/9393/2018,Criminal Case,Civil Judge Senior Division-1,Pooja Gupta,Deepak Tiwari,2018-10-03,Adjourned,Framing of Issues,2026-08-08,,2819,Agra,Uttar Pradesh
+UPAG0001612020,ARB/6112/2022,Execution Petition,ACJM Court-2,Sunita Agarwal,Priya Verma,2022-03-04,Adjourned,Evidence,2026-09-04,,1571,Agra,Uttar Pradesh
+UPAG0001622019,MAT/4364/2020,Execution Petition,District Judge Court,Kavita Singh,Pooja Agarwal,2020-02-02,Pending,Admission/Denial,2026-10-17,,2332,Agra,Uttar Pradesh
+UPAG0001632019,EX/2928/2023,Criminal Case,District Judge Court,Kavita Verma,Deepak Yadav,2023-07-05,Pending,Admission/Denial,2026-10-10,,1083,Agra,Uttar Pradesh
+UPAG0001642022,MAT/2680/2021,Motor Accident Claim,District Judge Court,Neha Gupta,Sunita Pandey,2021-11-24,Pending,Arguments,2026-08-31,,1671,Agra,Uttar Pradesh
+UPAG0001652025,CS/6012/2019,Criminal Case,Family Court,Pooja Yadav,Kavita Pandey,2019-05-13,Adjourned,Arguments,2026-07-23,,2597,Agra,Uttar Pradesh
+UPAG0001662025,ARB/6830/2024,Civil Suit,ACJM Court-2,Pooja Verma,Anita Yadav,2024-11-11,Pending,Admission/Denial,2026-08-12,,588,Agra,Uttar Pradesh
+UPAG0001672023,CR/9132/2018,Execution Petition,District Judge Court,Pooja Gupta,Anita Mishra,2018-10-31,Pending,Cross Examination,2026-08-28,,2791,Agra,Uttar Pradesh
+UPAG0001682022,CR/2753/2018,Cheque Bounce (Sec 138),ACJM Court-1,Neha Singh,Sunita Pandey,2018-08-15,Pending,Framing of Issues,2026-07-12,,2868,Agra,Uttar Pradesh
+UPAG0001692022,CR/5061/2018,Matrimonial,Family Court,Amit Verma,Amit Gupta,2018-11-20,Pending,Cross Examination,2026-09-01,,2771,Agra,Uttar Pradesh
+UPAG0001702023,CC/9334/2024,Criminal Case,Civil Judge Senior Division-1,Ramesh Verma,Ramesh Chauhan,2024-07-06,Pending,Framing of Issues,2026-09-10,,716,Agra,Uttar Pradesh
+UPAG0001712018,EX/9038/2025,Criminal Case,ACJM Court-1,Deepak Agarwal,Kavita Singh,2025-04-21,Adjourned,Admission/Denial,2026-08-15,,427,Agra,Uttar Pradesh
+UPAG0001722018,CR/7302/2022,Matrimonial,ACJM Court-2,Kavita Tiwari,Priya Yadav,2022-07-22,Pending,Cross Examination,2026-09-19,,1431,Agra,Uttar Pradesh
+UPAG0001732023,EX/2242/2019,Matrimonial,ACJM Court-1,Amit Pandey,Suresh Yadav,2019-08-12,Reserved for Order,Arguments,2026-08-02,,2506,Agra,Uttar Pradesh
+UPAG0001742020,CS/929/2023,Civil Suit,ACJM Court-1,Rajesh Chauhan,Rajesh Singh,2023-03-26,Pending,Arguments,2026-07-24,,1184,Agra,Uttar Pradesh
+UPAG0001752020,EX/8533/2021,Arbitration,ACJM Court-2,Kavita Agarwal,Kavita Sharma,2021-09-03,Disposed,Disposed,,2022-12-25,478,Agra,Uttar Pradesh
+UPAG0001762021,ARB/5881/2019,Execution Petition,Civil Judge Senior Division-1,Ramesh Agarwal,Kavita Chauhan,2019-01-04,Pending,Admission/Denial,2026-07-23,,2726,Agra,Uttar Pradesh
+UPAG0001772019,EX/2294/2025,Execution Petition,ACJM Court-1,Neha Yadav,Rajesh Yadav,2025-07-17,Pending,Evidence,2026-06-24,,340,Agra,Uttar Pradesh
+UPAG0001782023,ARB/4828/2022,Civil Suit,Civil Judge Senior Division-1,Rajesh Pandey,Kavita Pandey,2022-06-29,Disposed,Disposed,,2023-10-30,488,Agra,Uttar Pradesh
+UPAG0001792019,CR/1684/2021,Cheque Bounce (Sec 138),ACJM Court-2,Sunita Yadav,Amit Yadav,2021-02-19,Order Uploaded,Arguments,2026-09-18,,1949,Agra,Uttar Pradesh
+UPAG0001802018,CS/737/2020,Arbitration,Civil Judge Senior Division-2,Neha Yadav,Kavita Pandey,2020-03-26,Pending,Final Hearing,2026-08-26,,2279,Agra,Uttar Pradesh
+UPAG0001812023,ARB/5318/2019,Arbitration,Civil Judge Senior Division-2,Rajesh Chauhan,Neha Agarwal,2019-09-03,Reserved for Order,Cross Examination,2026-07-10,,2484,Agra,Uttar Pradesh
+UPAG0001822025,MACT/9322/2021,Arbitration,ACJM Court-1,Kavita Sharma,Sunita Yadav,2021-10-09,Adjourned,Admission/Denial,2026-08-30,,1717,Agra,Uttar Pradesh
+UPAG0001832018,ARB/7875/2019,Execution Petition,ACJM Court-1,Deepak Chauhan,Pooja Singh,2019-03-25,Disposed,Disposed,,2023-12-10,1721,Agra,Uttar Pradesh
+UPAG0001842024,CR/4068/2018,Arbitration,Civil Judge Senior Division-1,Pooja Verma,Priya Sharma,2018-07-30,Pending,Final Hearing,2026-08-29,,2884,Agra,Uttar Pradesh
+UPAG0001852021,EX/8321/2021,Execution Petition,Family Court,Kavita Sharma,Neha Gupta,2021-07-08,Pending,Cross Examination,2026-09-19,,1810,Agra,Uttar Pradesh
+UPAG0001862025,ARB/6273/2020,Arbitration,ACJM Court-1,Anita Tiwari,Amit Yadav,2020-04-29,Pending,Cross Examination,2026-09-15,,2245,Agra,Uttar Pradesh
+UPAG0001872022,ARB/8032/2021,Motor Accident Claim,Civil Judge Senior Division-2,Priya Agarwal,Amit Agarwal,2021-12-22,Adjourned,Arguments,2026-09-23,,1643,Agra,Uttar Pradesh
+UPAG0001882025,MAT/7961/2021,Cheque Bounce (Sec 138),ACJM Court-1,Amit Agarwal,Vikram Verma,2021-05-04,Pending,Cross Examination,2026-07-19,,1875,Agra,Uttar Pradesh
+UPAG0001892023,CC/2499/2025,Arbitration,ACJM Court-1,Ramesh Agarwal,Neha Verma,2025-08-03,Pending,Framing of Issues,2026-08-12,,323,Agra,Uttar Pradesh
+UPAG0001902021,CR/8924/2022,Motor Accident Claim,ACJM Court-1,Amit Agarwal,Anita Verma,2022-12-17,Pending,Cross Examination,2026-08-23,,1283,Agra,Uttar Pradesh
+UPAG0001912021,MACT/3914/2024,Criminal Case,Civil Judge Senior Division-1,Suresh Mishra,Sunita Tiwari,2024-07-31,Pending,Evidence,2026-09-16,,691,Agra,Uttar Pradesh
+UPAG0001922020,EX/7893/2025,Cheque Bounce (Sec 138),ACJM Court-2,Deepak Singh,Vikram Yadav,2025-08-22,Pending,Framing of Issues,2026-09-01,,304,Agra,Uttar Pradesh
+UPAG0001932021,ARB/711/2025,Civil Suit,Civil Judge Senior Division-2,Rajesh Gupta,Ramesh Mishra,2025-03-30,Reserved for Order,Final Hearing,2026-07-04,,449,Agra,Uttar Pradesh
+UPAG0001942022,CS/251/2020,Motor Accident Claim,ACJM Court-1,Pooja Chauhan,Suresh Yadav,2020-02-03,Order Uploaded,Framing of Issues,2026-10-19,,2331,Agra,Uttar Pradesh
+UPAG0001952020,CC/8361/2023,Motor Accident Claim,ACJM Court-2,Vikram Singh,Suresh Yadav,2023-02-05,Pending,Arguments,2026-08-25,,1233,Agra,Uttar Pradesh
+UPAG0001962018,MACT/5623/2023,Motor Accident Claim,ACJM Court-1,Pooja Singh,Anita Chauhan,2023-02-23,Pending,Admission/Denial,2026-07-16,,1215,Agra,Uttar Pradesh
+UPAG0001972019,EX/1662/2022,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Anita Tiwari,Sunita Singh,2022-07-19,Pending,Evidence,2026-08-03,,1434,Agra,Uttar Pradesh
+UPAG0001982022,MAT/5047/2020,Execution Petition,Family Court,Neha Chauhan,Ramesh Agarwal,2020-12-04,Pending,Admission/Denial,2026-09-27,,2026,Agra,Uttar Pradesh
+UPAG0001992019,EX/5126/2022,Motor Accident Claim,Civil Judge Senior Division-2,Rajesh Pandey,Neha Agarwal,2022-01-12,Pending,Admission/Denial,2026-09-16,,1622,Agra,Uttar Pradesh
+UPAG0002002023,ARB/3718/2019,Motor Accident Claim,Civil Judge Senior Division-2,Anita Tiwari,Anita Tiwari,2019-04-26,Reserved for Order,Admission/Denial,2026-07-30,,2614,Agra,Uttar Pradesh
+UPAG0002012025,CC/8906/2024,Matrimonial,District Judge Court,Priya Singh,Deepak Chauhan,2024-10-17,Pending,Evidence,2026-09-01,,613,Agra,Uttar Pradesh
+UPAG0002022019,ARB/1938/2023,Execution Petition,Civil Judge Senior Division-1,Amit Pandey,Priya Chauhan,2023-11-23,Pending,Cross Examination,2026-08-08,,942,Agra,Uttar Pradesh
+UPAG0002032025,CS/3465/2019,Criminal Case,District Judge Court,Pooja Tiwari,Suresh Pandey,2019-09-06,Pending,Final Hearing,2026-08-28,,2481,Agra,Uttar Pradesh
+UPAG0002042025,ARB/1045/2018,Execution Petition,Family Court,Kavita Agarwal,Neha Sharma,2018-08-16,Pending,Final Hearing,2026-08-15,,2867,Agra,Uttar Pradesh
+UPAG0002052019,CS/7041/2020,Cheque Bounce (Sec 138),ACJM Court-1,Neha Verma,Amit Sharma,2020-11-08,Pending,Evidence,2026-07-20,,2052,Agra,Uttar Pradesh
+UPAG0002062020,CC/6987/2023,Civil Suit,ACJM Court-1,Rajesh Tiwari,Rajesh Mishra,2023-04-18,Pending,Evidence,2026-07-16,,1161,Agra,Uttar Pradesh
+UPAG0002072023,CS/3024/2025,Motor Accident Claim,Family Court,Rajesh Pandey,Anita Singh,2025-08-28,Reserved for Order,Evidence,2026-07-10,,298,Agra,Uttar Pradesh
+UPAG0002082024,ARB/6314/2018,Matrimonial,Civil Judge Senior Division-2,Priya Tiwari,Sunita Gupta,2018-04-04,Pending,Framing of Issues,2026-09-23,,3001,Agra,Uttar Pradesh
+UPAG0002092024,ARB/356/2020,Motor Accident Claim,Civil Judge Senior Division-2,Priya Verma,Suresh Chauhan,2020-02-12,Adjourned,Evidence,2026-06-27,,2322,Agra,Uttar Pradesh
+UPAG0002102021,MACT/824/2023,Arbitration,ACJM Court-2,Kavita Singh,Amit Singh,2023-01-03,Disposed,Disposed,,2023-07-11,189,Agra,Uttar Pradesh
+UPAG0002112021,CC/9538/2018,Criminal Case,ACJM Court-1,Pooja Chauhan,Deepak Yadav,2018-08-20,Pending,Arguments,2026-07-30,,2863,Agra,Uttar Pradesh
+UPAG0002122021,EX/5023/2021,Criminal Case,ACJM Court-1,Ramesh Pandey,Pooja Gupta,2021-05-21,Order Uploaded,Admission/Denial,2026-08-28,,1858,Agra,Uttar Pradesh
+UPAG0002132023,MACT/6344/2025,Execution Petition,Family Court,Sunita Mishra,Rajesh Gupta,2025-08-12,Disposed,Disposed,,2026-02-14,186,Agra,Uttar Pradesh
+UPAG0002142025,CR/3792/2021,Execution Petition,ACJM Court-1,Neha Gupta,Kavita Sharma,2021-05-13,Pending,Cross Examination,2026-08-30,,1866,Agra,Uttar Pradesh
+UPAG0002152024,CR/4277/2022,Execution Petition,Civil Judge Senior Division-2,Sunita Verma,Kavita Yadav,2022-08-18,Disposed,Disposed,,2023-08-17,364,Agra,Uttar Pradesh
+UPAG0002162018,MAT/6279/2019,Arbitration,District Judge Court,Pooja Chauhan,Ramesh Verma,2019-01-14,Disposed,Disposed,,2020-05-08,480,Agra,Uttar Pradesh
+UPAG0002172021,EX/3522/2020,Cheque Bounce (Sec 138),ACJM Court-1,Vikram Sharma,Priya Singh,2020-02-10,Adjourned,Admission/Denial,2026-09-23,,2324,Agra,Uttar Pradesh
+UPAG0002182021,MACT/3450/2019,Motor Accident Claim,ACJM Court-2,Priya Pandey,Sunita Agarwal,2019-04-26,Order Uploaded,Final Hearing,2026-08-23,,2614,Agra,Uttar Pradesh
+UPAG0002192022,MAT/8501/2023,Arbitration,ACJM Court-2,Kavita Verma,Neha Tiwari,2023-03-25,Disposed,Disposed,,2025-03-15,721,Agra,Uttar Pradesh
+UPAG0002202018,ARB/3725/2021,Criminal Case,District Judge Court,Anita Sharma,Vikram Pandey,2021-08-04,Pending,Cross Examination,2026-08-14,,1783,Agra,Uttar Pradesh
+UPAG0002212021,MAT/3868/2024,Motor Accident Claim,ACJM Court-2,Pooja Singh,Kavita Pandey,2024-06-30,Pending,Admission/Denial,2026-07-12,,722,Agra,Uttar Pradesh
+UPAG0002222025,MACT/8137/2025,Matrimonial,ACJM Court-2,Anita Yadav,Anita Gupta,2025-09-06,Pending,Admission/Denial,2026-10-06,,289,Agra,Uttar Pradesh
+UPAG0002232018,ARB/654/2024,Execution Petition,Civil Judge Senior Division-1,Deepak Sharma,Ramesh Mishra,2024-02-17,Pending,Arguments,2026-10-14,,856,Agra,Uttar Pradesh
+UPAG0002242018,CR/8385/2025,Criminal Case,ACJM Court-2,Sunita Sharma,Pooja Chauhan,2025-01-27,Pending,Final Hearing,2026-07-12,,511,Agra,Uttar Pradesh
+UPAG0002252024,CS/374/2025,Execution Petition,Family Court,Neha Agarwal,Amit Agarwal,2025-05-24,Pending,Evidence,2026-08-30,,394,Agra,Uttar Pradesh
+UPAG0002262020,CS/1678/2023,Cheque Bounce (Sec 138),Family Court,Anita Singh,Priya Chauhan,2023-08-20,Disposed,Disposed,,2026-04-17,971,Agra,Uttar Pradesh
+UPAG0002272024,CS/6212/2023,Matrimonial,ACJM Court-2,Kavita Chauhan,Priya Singh,2023-11-27,Adjourned,Framing of Issues,2026-07-27,,938,Agra,Uttar Pradesh
+UPAG0002282018,CS/6740/2025,Cheque Bounce (Sec 138),ACJM Court-2,Rajesh Pandey,Kavita Sharma,2025-09-02,Adjourned,Admission/Denial,2026-09-14,,293,Agra,Uttar Pradesh
+UPAG0002292024,MACT/5527/2018,Motor Accident Claim,Family Court,Suresh Pandey,Ramesh Singh,2018-02-08,Pending,Arguments,2026-08-25,,3056,Agra,Uttar Pradesh
+UPAG0002302019,MACT/4693/2025,Arbitration,Family Court,Pooja Sharma,Anita Yadav,2025-10-06,Pending,Evidence,2026-06-28,,259,Agra,Uttar Pradesh
+UPAG0002312024,CS/5003/2020,Arbitration,Civil Judge Senior Division-2,Pooja Singh,Pooja Mishra,2020-04-28,Pending,Admission/Denial,2026-10-06,,2246,Agra,Uttar Pradesh
+UPAG0002322020,CC/1384/2024,Matrimonial,Family Court,Neha Yadav,Ramesh Verma,2024-01-24,Pending,Final Hearing,2026-09-25,,880,Agra,Uttar Pradesh
+UPAG0002332024,CC/5447/2020,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Deepak Agarwal,Kavita Tiwari,2020-08-08,Pending,Arguments,2026-09-08,,2144,Agra,Uttar Pradesh
+UPAG0002342020,MACT/9698/2021,Arbitration,District Judge Court,Rajesh Verma,Pooja Agarwal,2021-12-28,Order Uploaded,Arguments,2026-08-17,,1637,Agra,Uttar Pradesh
+UPAG0002352024,MACT/2627/2025,Civil Suit,District Judge Court,Rajesh Yadav,Sunita Verma,2025-12-30,Pending,Evidence,2026-07-12,,174,Agra,Uttar Pradesh
+UPAG0002362022,CS/2270/2018,Matrimonial,Civil Judge Senior Division-1,Anita Mishra,Kavita Pandey,2018-01-22,Pending,Cross Examination,2026-09-28,,3073,Agra,Uttar Pradesh
+UPAG0002372023,ARB/1624/2023,Execution Petition,Family Court,Pooja Yadav,Rajesh Sharma,2023-09-30,Pending,Framing of Issues,2026-07-04,,996,Agra,Uttar Pradesh
+UPAG0002382021,ARB/8637/2022,Execution Petition,Civil Judge Senior Division-2,Deepak Mishra,Anita Gupta,2022-08-22,Adjourned,Framing of Issues,2026-09-23,,1400,Agra,Uttar Pradesh
+UPAG0002392020,EX/4621/2021,Matrimonial,ACJM Court-2,Vikram Tiwari,Suresh Yadav,2021-05-18,Pending,Framing of Issues,2026-07-01,,1861,Agra,Uttar Pradesh
+UPAG0002402021,EX/1852/2020,Motor Accident Claim,Civil Judge Senior Division-2,Vikram Sharma,Rajesh Yadav,2020-10-07,Disposed,Disposed,,2024-05-05,1306,Agra,Uttar Pradesh
+UPAG0002412025,MAT/7155/2024,Execution Petition,District Judge Court,Pooja Gupta,Vikram Yadav,2024-12-15,Adjourned,Cross Examination,2026-08-04,,554,Agra,Uttar Pradesh
+UPAG0002422024,MAT/4875/2025,Criminal Case,District Judge Court,Neha Tiwari,Pooja Singh,2025-10-18,Pending,Framing of Issues,2026-07-15,,247,Agra,Uttar Pradesh
+UPAG0002432023,CS/9338/2022,Matrimonial,Civil Judge Senior Division-2,Pooja Pandey,Anita Pandey,2022-03-21,Adjourned,Evidence,2026-08-12,,1554,Agra,Uttar Pradesh
+UPAG0002442022,CC/1233/2023,Motor Accident Claim,ACJM Court-2,Deepak Tiwari,Anita Agarwal,2023-03-06,Pending,Arguments,2026-10-03,,1204,Agra,Uttar Pradesh
+UPAG0002452024,CS/7457/2020,Motor Accident Claim,Family Court,Kavita Chauhan,Rajesh Pandey,2020-10-31,Pending,Cross Examination,2026-08-16,,2060,Agra,Uttar Pradesh
+UPAG0002462023,MACT/8896/2025,Execution Petition,Family Court,Deepak Verma,Suresh Singh,2025-10-04,Pending,Admission/Denial,2026-10-02,,261,Agra,Uttar Pradesh
+UPAG0002472018,ARB/6647/2025,Matrimonial,ACJM Court-1,Rajesh Verma,Ramesh Verma,2025-06-15,Pending,Framing of Issues,2026-09-09,,372,Agra,Uttar Pradesh
+UPAG0002482021,EX/6229/2020,Arbitration,ACJM Court-2,Kavita Chauhan,Neha Pandey,2020-06-28,Disposed,Disposed,,2023-11-12,1232,Agra,Uttar Pradesh
+UPAG0002492019,MAT/6915/2019,Matrimonial,Civil Judge Senior Division-1,Suresh Gupta,Sunita Agarwal,2019-09-10,Order Uploaded,Framing of Issues,2026-08-23,,2477,Agra,Uttar Pradesh
+UPAG0002502023,EX/1699/2023,Cheque Bounce (Sec 138),ACJM Court-2,Neha Tiwari,Sunita Verma,2023-02-09,Pending,Framing of Issues,2026-08-23,,1229,Agra,Uttar Pradesh
+UPAG0002512023,MACT/1891/2018,Cheque Bounce (Sec 138),District Judge Court,Anita Singh,Amit Gupta,2018-07-03,Disposed,Disposed,,2018-11-16,136,Agra,Uttar Pradesh
+UPAG0002522025,CR/6736/2024,Criminal Case,District Judge Court,Anita Gupta,Deepak Mishra,2024-03-10,Pending,Final Hearing,2026-08-16,,834,Agra,Uttar Pradesh
+UPAG0002532025,ARB/7137/2018,Motor Accident Claim,ACJM Court-2,Ramesh Singh,Priya Agarwal,2018-04-30,Disposed,Disposed,,2019-09-06,494,Agra,Uttar Pradesh
+UPAG0002542019,CC/8896/2025,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Sunita Yadav,Priya Tiwari,2025-11-22,Adjourned,Evidence,2026-09-04,,212,Agra,Uttar Pradesh
+UPAG0002552023,ARB/6467/2020,Motor Accident Claim,Family Court,Rajesh Chauhan,Suresh Yadav,2020-12-10,Reserved for Order,Framing of Issues,2026-08-29,,2020,Agra,Uttar Pradesh
+UPAG0002562022,ARB/9769/2023,Arbitration,Civil Judge Senior Division-1,Deepak Gupta,Sunita Verma,2023-02-19,Pending,Arguments,2026-09-17,,1219,Agra,Uttar Pradesh
+UPAG0002572020,ARB/6464/2021,Civil Suit,ACJM Court-2,Pooja Gupta,Pooja Mishra,2021-06-04,Pending,Final Hearing,2026-09-19,,1844,Agra,Uttar Pradesh
+UPAG0002582020,ARB/2833/2020,Execution Petition,ACJM Court-2,Vikram Gupta,Anita Yadav,2020-01-31,Disposed,Disposed,,2024-03-20,1510,Agra,Uttar Pradesh
+UPAG0002592018,EX/2336/2023,Arbitration,Civil Judge Senior Division-2,Rajesh Pandey,Amit Tiwari,2023-01-22,Pending,Final Hearing,2026-08-07,,1247,Agra,Uttar Pradesh
+UPAG0002602025,EX/2840/2025,Execution Petition,Civil Judge Senior Division-1,Pooja Sharma,Priya Agarwal,2025-09-05,Pending,Evidence,2026-10-08,,290,Agra,Uttar Pradesh
+UPAG0002612025,ARB/8215/2021,Criminal Case,Family Court,Amit Verma,Pooja Verma,2021-01-30,Pending,Framing of Issues,2026-07-14,,1969,Agra,Uttar Pradesh
+UPAG0002622018,CC/7331/2024,Cheque Bounce (Sec 138),Family Court,Priya Mishra,Suresh Singh,2024-02-03,Order Uploaded,Framing of Issues,2026-08-31,,870,Agra,Uttar Pradesh
+UPAG0002632019,EX/2023/2018,Execution Petition,Civil Judge Senior Division-2,Priya Chauhan,Neha Yadav,2018-05-13,Pending,Admission/Denial,2026-10-11,,2962,Agra,Uttar Pradesh
+UPAG0002642020,CC/3485/2024,Motor Accident Claim,Civil Judge Senior Division-2,Ramesh Chauhan,Sunita Pandey,2024-11-04,Pending,Framing of Issues,2026-09-09,,595,Agra,Uttar Pradesh
+UPAG0002652022,MAT/9483/2024,Arbitration,ACJM Court-1,Amit Verma,Anita Mishra,2024-09-10,Pending,Evidence,2026-09-21,,650,Agra,Uttar Pradesh
+UPAG0002662020,CR/2496/2021,Cheque Bounce (Sec 138),District Judge Court,Sunita Singh,Deepak Mishra,2021-02-09,Disposed,Disposed,,2025-04-15,1526,Agra,Uttar Pradesh
+UPAG0002672024,EX/7505/2023,Criminal Case,Civil Judge Senior Division-1,Deepak Verma,Rajesh Pandey,2023-06-28,Disposed,Disposed,,2025-03-29,640,Agra,Uttar Pradesh
+UPAG0002682025,EX/5462/2021,Motor Accident Claim,Family Court,Ramesh Verma,Neha Tiwari,2021-02-13,Order Uploaded,Admission/Denial,2026-08-09,,1955,Agra,Uttar Pradesh
+UPAG0002692024,CR/7139/2025,Motor Accident Claim,Civil Judge Senior Division-2,Kavita Agarwal,Sunita Agarwal,2025-06-13,Pending,Framing of Issues,2026-07-01,,374,Agra,Uttar Pradesh
+UPAG0002702025,CC/5731/2024,Arbitration,District Judge Court,Ramesh Sharma,Suresh Tiwari,2024-02-20,Pending,Evidence,2026-10-10,,853,Agra,Uttar Pradesh
+UPAG0002712018,EX/3414/2019,Cheque Bounce (Sec 138),District Judge Court,Anita Agarwal,Anita Agarwal,2019-05-24,Pending,Evidence,2026-08-20,,2586,Agra,Uttar Pradesh
+UPAG0002722020,CS/6593/2025,Matrimonial,District Judge Court,Vikram Singh,Rajesh Verma,2025-05-05,Pending,Admission/Denial,2026-08-09,,413,Agra,Uttar Pradesh
+UPAG0002732020,ARB/3805/2019,Civil Suit,Family Court,Deepak Tiwari,Ramesh Sharma,2019-01-25,Pending,Admission/Denial,2026-07-02,,2705,Agra,Uttar Pradesh
+UPAG0002742024,MACT/2265/2021,Cheque Bounce (Sec 138),ACJM Court-2,Suresh Singh,Rajesh Verma,2021-11-08,Pending,Admission/Denial,2026-10-11,,1687,Agra,Uttar Pradesh
+UPAG0002752022,CR/6370/2019,Civil Suit,Civil Judge Senior Division-2,Deepak Gupta,Suresh Pandey,2019-02-24,Pending,Cross Examination,2026-10-13,,2675,Agra,Uttar Pradesh
+UPAG0002762023,MACT/3590/2018,Arbitration,District Judge Court,Neha Gupta,Rajesh Chauhan,2018-02-04,Disposed,Disposed,,2020-10-22,991,Agra,Uttar Pradesh
+UPAG0002772019,CR/2117/2025,Execution Petition,Family Court,Neha Mishra,Sunita Mishra,2025-09-13,Reserved for Order,Framing of Issues,2026-07-04,,282,Agra,Uttar Pradesh
+UPAG0002782021,ARB/9946/2019,Criminal Case,Family Court,Neha Chauhan,Vikram Sharma,2019-07-27,Pending,Admission/Denial,2026-07-03,,2522,Agra,Uttar Pradesh
+UPAG0002792021,MACT/6518/2021,Criminal Case,ACJM Court-1,Deepak Sharma,Priya Tiwari,2021-05-20,Pending,Final Hearing,2026-08-27,,1859,Agra,Uttar Pradesh
+UPAG0002802019,ARB/297/2019,Criminal Case,ACJM Court-1,Sunita Gupta,Rajesh Chauhan,2019-04-07,Pending,Final Hearing,2026-09-07,,2633,Agra,Uttar Pradesh
+UPAG0002812025,CC/1295/2022,Arbitration,Civil Judge Senior Division-1,Pooja Verma,Ramesh Agarwal,2022-02-05,Disposed,Disposed,,2026-08-15,1652,Agra,Uttar Pradesh
+UPAG0002822024,ARB/4793/2020,Civil Suit,District Judge Court,Neha Pandey,Rajesh Mishra,2020-06-02,Reserved for Order,Admission/Denial,2026-10-02,,2211,Agra,Uttar Pradesh
+UPAG0002832020,MAT/1469/2022,Civil Suit,ACJM Court-1,Suresh Pandey,Priya Gupta,2022-07-06,Disposed,Disposed,,2025-10-09,1191,Agra,Uttar Pradesh
+UPAG0002842019,MAT/7267/2024,Matrimonial,District Judge Court,Priya Sharma,Priya Verma,2024-01-07,Pending,Final Hearing,2026-09-12,,897,Agra,Uttar Pradesh
+UPAG0002852022,MACT/2977/2019,Execution Petition,Civil Judge Senior Division-1,Ramesh Gupta,Neha Sharma,2019-04-21,Disposed,Disposed,,2019-11-09,202,Agra,Uttar Pradesh
+UPAG0002862022,CR/6192/2019,Execution Petition,Civil Judge Senior Division-2,Neha Agarwal,Neha Verma,2019-11-03,Order Uploaded,Evidence,2026-08-28,,2423,Agra,Uttar Pradesh
+UPAG0002872019,MAT/9547/2021,Cheque Bounce (Sec 138),District Judge Court,Suresh Tiwari,Kavita Pandey,2021-10-04,Pending,Framing of Issues,2026-08-29,,1722,Agra,Uttar Pradesh
+UPAG0002882023,CR/4279/2018,Execution Petition,Civil Judge Senior Division-1,Pooja Verma,Priya Pandey,2018-08-16,Reserved for Order,Evidence,2026-07-14,,2867,Agra,Uttar Pradesh
+UPAG0002892018,EX/6063/2018,Cheque Bounce (Sec 138),ACJM Court-2,Anita Gupta,Ramesh Pandey,2018-06-30,Reserved for Order,Admission/Denial,2026-07-24,,2914,Agra,Uttar Pradesh
+UPAG0002902024,MACT/5341/2025,Execution Petition,ACJM Court-1,Suresh Chauhan,Sunita Verma,2025-05-09,Pending,Cross Examination,2026-07-24,,409,Agra,Uttar Pradesh
+UPAG0002912018,EX/1229/2025,Civil Suit,ACJM Court-2,Vikram Agarwal,Sunita Verma,2025-07-20,Pending,Cross Examination,2026-10-03,,337,Agra,Uttar Pradesh
+UPAG0002922022,MACT/4074/2023,Civil Suit,ACJM Court-2,Sunita Chauhan,Kavita Singh,2023-02-14,Pending,Admission/Denial,2026-07-30,,1224,Agra,Uttar Pradesh
+UPAG0002932018,EX/491/2024,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Amit Yadav,Deepak Sharma,2024-02-17,Adjourned,Framing of Issues,2026-07-12,,856,Agra,Uttar Pradesh
+UPAG0002942022,CS/3461/2018,Cheque Bounce (Sec 138),Family Court,Priya Mishra,Kavita Sharma,2018-01-06,Disposed,Disposed,,2022-05-26,1601,Agra,Uttar Pradesh
+UPAG0002952021,CC/8615/2019,Motor Accident Claim,ACJM Court-2,Neha Yadav,Kavita Verma,2019-08-07,Pending,Cross Examination,2026-06-28,,2511,Agra,Uttar Pradesh
+UPAG0002962024,CS/9797/2019,Arbitration,Family Court,Ramesh Mishra,Deepak Gupta,2019-01-27,Pending,Arguments,2026-10-05,,2703,Agra,Uttar Pradesh
+UPAG0002972024,MACT/5445/2021,Matrimonial,ACJM Court-1,Kavita Agarwal,Priya Verma,2021-04-09,Reserved for Order,Arguments,2026-10-19,,1900,Agra,Uttar Pradesh
+UPAG0002982020,CS/2793/2019,Cheque Bounce (Sec 138),ACJM Court-2,Kavita Yadav,Rajesh Verma,2019-07-12,Adjourned,Cross Examination,2026-07-06,,2537,Agra,Uttar Pradesh
+UPAG0002992025,MAT/2064/2022,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Anita Agarwal,Neha Chauhan,2022-01-07,Pending,Evidence,2026-08-01,,1627,Agra,Uttar Pradesh
+UPAG0003002019,MACT/4166/2020,Cheque Bounce (Sec 138),ACJM Court-1,Rajesh Pandey,Ramesh Agarwal,2020-05-30,Reserved for Order,Framing of Issues,2026-07-11,,2214,Agra,Uttar Pradesh
+UPAG0003012025,ARB/9113/2019,Civil Suit,Civil Judge Senior Division-2,Suresh Tiwari,Suresh Gupta,2019-12-14,Order Uploaded,Evidence,2026-10-10,,2382,Agra,Uttar Pradesh
+UPAG0003022020,CR/6663/2018,Civil Suit,ACJM Court-1,Deepak Verma,Pooja Chauhan,2018-02-18,Adjourned,Framing of Issues,2026-07-21,,3046,Agra,Uttar Pradesh
+UPAG0003032025,CC/2210/2018,Civil Suit,Civil Judge Senior Division-1,Sunita Verma,Ramesh Tiwari,2018-11-04,Order Uploaded,Evidence,2026-07-18,,2787,Agra,Uttar Pradesh
+UPAG0003042024,EX/583/2019,Arbitration,ACJM Court-2,Deepak Mishra,Anita Yadav,2019-11-20,Pending,Arguments,2026-09-23,,2406,Agra,Uttar Pradesh
+UPAG0003052020,CS/4126/2020,Matrimonial,District Judge Court,Vikram Tiwari,Rajesh Pandey,2020-02-06,Pending,Final Hearing,2026-10-14,,2328,Agra,Uttar Pradesh
+UPAG0003062024,CR/8714/2018,Civil Suit,Civil Judge Senior Division-2,Deepak Pandey,Ramesh Mishra,2018-09-07,Pending,Admission/Denial,2026-07-10,,2845,Agra,Uttar Pradesh
+UPAG0003072023,ARB/8331/2022,Execution Petition,ACJM Court-1,Rajesh Agarwal,Anita Sharma,2022-01-10,Pending,Framing of Issues,2026-08-24,,1624,Agra,Uttar Pradesh
+UPAG0003082022,CS/7828/2024,Criminal Case,Family Court,Sunita Chauhan,Priya Gupta,2024-09-11,Pending,Evidence,2026-10-04,,649,Agra,Uttar Pradesh
+UPAG0003092018,CC/3694/2020,Motor Accident Claim,Family Court,Rajesh Yadav,Anita Gupta,2020-10-12,Pending,Arguments,2026-08-30,,2079,Agra,Uttar Pradesh
+UPAG0003102023,ARB/562/2024,Matrimonial,District Judge Court,Neha Yadav,Pooja Chauhan,2024-08-23,Adjourned,Arguments,2026-09-20,,668,Agra,Uttar Pradesh
+UPAG0003112025,ARB/5163/2024,Criminal Case,Civil Judge Senior Division-2,Kavita Sharma,Suresh Sharma,2024-04-25,Adjourned,Arguments,2026-10-04,,788,Agra,Uttar Pradesh
+UPAG0003122018,MAT/3400/2024,Criminal Case,Civil Judge Senior Division-2,Sunita Gupta,Sunita Sharma,2024-09-30,Pending,Evidence,2026-08-23,,630,Agra,Uttar Pradesh
+UPAG0003132019,CC/8722/2019,Arbitration,ACJM Court-1,Suresh Yadav,Neha Mishra,2019-08-29,Disposed,Disposed,,2020-09-12,380,Agra,Uttar Pradesh
+UPAG0003142020,CR/7257/2024,Civil Suit,District Judge Court,Kavita Yadav,Anita Pandey,2024-07-28,Pending,Admission/Denial,2026-08-03,,694,Agra,Uttar Pradesh
+UPAG0003152020,EX/5126/2024,Cheque Bounce (Sec 138),District Judge Court,Neha Agarwal,Anita Gupta,2024-11-18,Pending,Admission/Denial,2026-09-16,,581,Agra,Uttar Pradesh
+UPAG0003162018,CR/9969/2018,Motor Accident Claim,ACJM Court-1,Pooja Singh,Deepak Chauhan,2018-01-08,Order Uploaded,Evidence,2026-08-12,,3087,Agra,Uttar Pradesh
+UPAG0003172021,MAT/5334/2023,Criminal Case,Civil Judge Senior Division-2,Deepak Verma,Neha Yadav,2023-07-26,Pending,Final Hearing,2026-07-02,,1062,Agra,Uttar Pradesh
+UPAG0003182019,MAT/4305/2018,Matrimonial,Civil Judge Senior Division-1,Neha Sharma,Ramesh Mishra,2018-02-16,Pending,Final Hearing,2026-09-19,,3048,Agra,Uttar Pradesh
+UPAG0003192024,MAT/9046/2022,Criminal Case,ACJM Court-2,Suresh Tiwari,Pooja Singh,2022-09-15,Reserved for Order,Arguments,2026-08-25,,1376,Agra,Uttar Pradesh
+UPAG0003202022,CS/5321/2023,Civil Suit,ACJM Court-1,Suresh Verma,Sunita Gupta,2023-01-23,Adjourned,Final Hearing,2026-06-27,,1246,Agra,Uttar Pradesh
+UPAG0003212019,MAT/9832/2019,Motor Accident Claim,Family Court,Kavita Sharma,Rajesh Gupta,2019-10-22,Pending,Cross Examination,2026-10-15,,2435,Agra,Uttar Pradesh
+UPAG0003222021,CR/6805/2022,Criminal Case,District Judge Court,Amit Pandey,Vikram Agarwal,2022-11-14,Pending,Framing of Issues,2026-08-04,,1316,Agra,Uttar Pradesh
+UPAG0003232025,CR/993/2020,Civil Suit,ACJM Court-1,Ramesh Mishra,Suresh Agarwal,2020-08-30,Pending,Admission/Denial,2026-09-04,,2122,Agra,Uttar Pradesh
+UPAG0003242018,CR/2898/2025,Arbitration,District Judge Court,Vikram Verma,Kavita Verma,2025-01-04,Pending,Framing of Issues,2026-07-05,,534,Agra,Uttar Pradesh
+UPAG0003252022,CS/9014/2022,Execution Petition,ACJM Court-2,Anita Yadav,Rajesh Yadav,2022-06-17,Pending,Arguments,2026-09-15,,1466,Agra,Uttar Pradesh
+UPAG0003262022,CR/4500/2022,Civil Suit,Family Court,Ramesh Gupta,Neha Verma,2022-12-31,Pending,Evidence,2026-08-21,,1269,Agra,Uttar Pradesh
+UPAG0003272021,ARB/1099/2025,Matrimonial,ACJM Court-2,Amit Mishra,Amit Tiwari,2025-06-29,Adjourned,Cross Examination,2026-08-14,,358,Agra,Uttar Pradesh
+UPAG0003282018,ARB/9458/2020,Execution Petition,Family Court,Pooja Chauhan,Anita Verma,2020-08-23,Pending,Final Hearing,2026-08-12,,2129,Agra,Uttar Pradesh
+UPAG0003292021,CR/799/2019,Criminal Case,ACJM Court-2,Suresh Mishra,Priya Gupta,2019-12-10,Order Uploaded,Cross Examination,2026-10-04,,2386,Agra,Uttar Pradesh
+UPAG0003302019,CS/6458/2020,Matrimonial,Family Court,Rajesh Pandey,Sunita Agarwal,2020-11-22,Reserved for Order,Cross Examination,2026-10-18,,2038,Agra,Uttar Pradesh
+UPAG0003312024,CS/6890/2023,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Anita Chauhan,Pooja Chauhan,2023-02-20,Pending,Evidence,2026-09-20,,1218,Agra,Uttar Pradesh
+UPAG0003322022,CC/8875/2019,Arbitration,ACJM Court-1,Rajesh Agarwal,Rajesh Tiwari,2019-03-09,Adjourned,Cross Examination,2026-10-01,,2662,Agra,Uttar Pradesh
+UPAG0003332024,CR/6681/2024,Execution Petition,Civil Judge Senior Division-1,Rajesh Yadav,Neha Singh,2024-10-30,Pending,Evidence,2026-07-28,,600,Agra,Uttar Pradesh
+UPAG0003342023,CC/5065/2023,Matrimonial,ACJM Court-1,Vikram Tiwari,Neha Verma,2023-05-01,Reserved for Order,Arguments,2026-06-25,,1148,Agra,Uttar Pradesh
+UPAG0003352023,MAT/6928/2019,Matrimonial,Family Court,Deepak Verma,Priya Tiwari,2019-07-05,Order Uploaded,Arguments,2026-08-18,,2544,Agra,Uttar Pradesh
+UPAG0003362023,CC/1020/2022,Motor Accident Claim,Family Court,Anita Verma,Vikram Pandey,2022-07-26,Pending,Final Hearing,2026-08-28,,1427,Agra,Uttar Pradesh
+UPAG0003372018,CR/3258/2019,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Ramesh Singh,Ramesh Tiwari,2019-07-10,Reserved for Order,Evidence,2026-10-13,,2539,Agra,Uttar Pradesh
+UPAG0003382025,ARB/6603/2022,Motor Accident Claim,District Judge Court,Suresh Sharma,Priya Yadav,2022-01-16,Pending,Final Hearing,2026-08-09,,1618,Agra,Uttar Pradesh
+UPAG0003392025,ARB/9133/2024,Execution Petition,ACJM Court-1,Sunita Gupta,Vikram Verma,2024-08-30,Pending,Framing of Issues,2026-10-12,,661,Agra,Uttar Pradesh
+UPAG0003402021,CC/3726/2018,Execution Petition,District Judge Court,Priya Singh,Vikram Mishra,2018-04-23,Pending,Cross Examination,2026-10-10,,2982,Agra,Uttar Pradesh
+UPAG0003412018,EX/2267/2018,Cheque Bounce (Sec 138),District Judge Court,Anita Chauhan,Ramesh Singh,2018-03-24,Adjourned,Framing of Issues,2026-09-29,,3012,Agra,Uttar Pradesh
+UPAG0003422022,EX/6268/2024,Cheque Bounce (Sec 138),ACJM Court-1,Kavita Agarwal,Priya Tiwari,2024-10-27,Order Uploaded,Framing of Issues,2026-09-22,,603,Agra,Uttar Pradesh
+UPAG0003432019,CS/8480/2025,Arbitration,District Judge Court,Sunita Pandey,Deepak Chauhan,2025-08-05,Adjourned,Cross Examination,2026-08-12,,321,Agra,Uttar Pradesh
+UPAG0003442019,MAT/4629/2021,Matrimonial,District Judge Court,Sunita Agarwal,Vikram Agarwal,2021-03-03,Disposed,Disposed,,2024-02-12,1076,Agra,Uttar Pradesh
+UPAG0003452018,CC/9930/2020,Criminal Case,ACJM Court-2,Deepak Yadav,Deepak Gupta,2020-02-11,Pending,Admission/Denial,2026-07-23,,2323,Agra,Uttar Pradesh
+UPAG0003462022,EX/6728/2018,Motor Accident Claim,ACJM Court-2,Neha Sharma,Pooja Chauhan,2018-04-15,Pending,Arguments,2026-07-30,,2990,Agra,Uttar Pradesh
+UPAG0003472025,MACT/5973/2021,Motor Accident Claim,Family Court,Vikram Gupta,Deepak Pandey,2021-11-06,Disposed,Disposed,,2025-12-10,1495,Agra,Uttar Pradesh
+UPAG0003482022,MACT/9259/2020,Matrimonial,Civil Judge Senior Division-2,Deepak Yadav,Deepak Verma,2020-01-12,Pending,Arguments,2026-07-09,,2353,Agra,Uttar Pradesh
+UPAG0003492024,CC/5528/2021,Criminal Case,ACJM Court-1,Vikram Chauhan,Vikram Tiwari,2021-12-26,Disposed,Disposed,,2023-12-14,718,Agra,Uttar Pradesh
+UPAG0003502019,EX/3287/2019,Execution Petition,Family Court,Suresh Mishra,Amit Agarwal,2019-04-28,Pending,Final Hearing,2026-09-12,,2612,Agra,Uttar Pradesh
+UPAG0003512021,MAT/6804/2018,Cheque Bounce (Sec 138),Family Court,Kavita Gupta,Sunita Gupta,2018-08-10,Reserved for Order,Evidence,2026-07-10,,2873,Agra,Uttar Pradesh
+UPAG0003522023,MACT/1050/2023,Matrimonial,Civil Judge Senior Division-1,Kavita Agarwal,Priya Gupta,2023-06-21,Disposed,Disposed,,2024-09-15,452,Agra,Uttar Pradesh
+UPAG0003532019,CR/7205/2024,Cheque Bounce (Sec 138),District Judge Court,Rajesh Mishra,Rajesh Tiwari,2024-06-18,Pending,Final Hearing,2026-10-01,,734,Agra,Uttar Pradesh
+UPAG0003542023,CS/5379/2018,Civil Suit,Family Court,Priya Sharma,Deepak Sharma,2018-01-20,Pending,Admission/Denial,2026-09-24,,3075,Agra,Uttar Pradesh
+UPAG0003552022,CR/1782/2020,Criminal Case,ACJM Court-2,Amit Chauhan,Vikram Gupta,2020-10-16,Disposed,Disposed,,2022-12-20,795,Agra,Uttar Pradesh
+UPAG0003562025,MACT/8624/2018,Cheque Bounce (Sec 138),Family Court,Amit Yadav,Rajesh Gupta,2018-09-25,Pending,Framing of Issues,2026-07-30,,2827,Agra,Uttar Pradesh
+UPAG0003572024,CS/3842/2023,Matrimonial,Civil Judge Senior Division-2,Neha Gupta,Priya Sharma,2023-07-01,Adjourned,Cross Examination,2026-07-14,,1087,Agra,Uttar Pradesh
+UPAG0003582018,EX/4290/2023,Criminal Case,Family Court,Pooja Sharma,Pooja Sharma,2023-08-29,Pending,Admission/Denial,2026-09-22,,1028,Agra,Uttar Pradesh
+UPAG0003592019,EX/7379/2019,Motor Accident Claim,ACJM Court-2,Suresh Pandey,Vikram Tiwari,2019-03-19,Adjourned,Admission/Denial,2026-06-29,,2652,Agra,Uttar Pradesh
+UPAG0003602018,MAT/6995/2019,Criminal Case,District Judge Court,Suresh Pandey,Vikram Chauhan,2019-09-20,Disposed,Disposed,,2023-07-01,1380,Agra,Uttar Pradesh
+UPAG0003612019,ARB/2028/2024,Motor Accident Claim,ACJM Court-1,Suresh Verma,Kavita Singh,2024-10-16,Pending,Cross Examination,2026-10-07,,614,Agra,Uttar Pradesh
+UPAG0003622021,MAT/6813/2020,Cheque Bounce (Sec 138),ACJM Court-1,Anita Sharma,Amit Tiwari,2020-03-29,Pending,Arguments,2026-08-28,,2276,Agra,Uttar Pradesh
+UPAG0003632018,MACT/1558/2025,Execution Petition,Civil Judge Senior Division-1,Pooja Tiwari,Anita Verma,2025-09-19,Pending,Cross Examination,2026-06-23,,276,Agra,Uttar Pradesh
+UPAG0003642021,EX/4950/2018,Motor Accident Claim,ACJM Court-1,Kavita Sharma,Suresh Gupta,2018-11-04,Disposed,Disposed,,2020-07-10,614,Agra,Uttar Pradesh
+UPAG0003652023,EX/1998/2018,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Ramesh Sharma,Anita Gupta,2018-06-11,Pending,Framing of Issues,2026-10-03,,2933,Agra,Uttar Pradesh
+UPAG0003662019,MAT/5715/2022,Execution Petition,Civil Judge Senior Division-2,Suresh Mishra,Rajesh Tiwari,2022-01-04,Order Uploaded,Framing of Issues,2026-07-27,,1630,Agra,Uttar Pradesh
+UPAG0003672024,MACT/2832/2022,Motor Accident Claim,Civil Judge Senior Division-1,Anita Sharma,Anita Verma,2022-04-29,Reserved for Order,Final Hearing,2026-10-03,,1515,Agra,Uttar Pradesh
+UPAG0003682025,CR/6321/2024,Execution Petition,ACJM Court-1,Pooja Sharma,Deepak Gupta,2024-08-16,Adjourned,Final Hearing,2026-09-17,,675,Agra,Uttar Pradesh
+UPAG0003692018,CS/4386/2023,Civil Suit,District Judge Court,Sunita Sharma,Neha Pandey,2023-06-23,Reserved for Order,Admission/Denial,2026-08-18,,1095,Agra,Uttar Pradesh
+UPAG0003702023,ARB/8670/2024,Motor Accident Claim,District Judge Court,Neha Chauhan,Suresh Mishra,2024-06-19,Disposed,Disposed,,2028-06-19,1461,Agra,Uttar Pradesh
+UPAG0003712024,CR/9247/2025,Motor Accident Claim,Family Court,Ramesh Sharma,Deepak Gupta,2025-06-03,Pending,Cross Examination,2026-08-06,,384,Agra,Uttar Pradesh
+UPAG0003722019,CC/8155/2023,Cheque Bounce (Sec 138),ACJM Court-1,Priya Yadav,Vikram Sharma,2023-04-07,Pending,Cross Examination,2026-07-14,,1172,Agra,Uttar Pradesh
+UPAG0003732021,CS/7621/2020,Arbitration,ACJM Court-2,Pooja Tiwari,Suresh Tiwari,2020-07-01,Disposed,Disposed,,2023-01-02,915,Agra,Uttar Pradesh
+UPAG0003742018,CS/6709/2023,Matrimonial,ACJM Court-2,Ramesh Pandey,Amit Sharma,2023-01-06,Pending,Evidence,2026-08-25,,1263,Agra,Uttar Pradesh
+UPAG0003752021,MACT/7574/2024,Arbitration,ACJM Court-1,Sunita Sharma,Priya Tiwari,2024-10-10,Disposed,Disposed,,2027-11-15,1131,Agra,Uttar Pradesh
+UPAG0003762025,MACT/6052/2021,Arbitration,District Judge Court,Kavita Verma,Suresh Singh,2021-09-21,Adjourned,Evidence,2026-09-07,,1735,Agra,Uttar Pradesh
+UPAG0003772022,ARB/8652/2021,Matrimonial,ACJM Court-1,Neha Verma,Ramesh Gupta,2021-10-30,Adjourned,Final Hearing,2026-10-03,,1696,Agra,Uttar Pradesh
+UPAG0003782024,CS/4266/2019,Cheque Bounce (Sec 138),Family Court,Priya Singh,Suresh Mishra,2019-07-30,Disposed,Disposed,,2023-11-13,1567,Agra,Uttar Pradesh
+UPAG0003792023,CS/6890/2020,Execution Petition,Civil Judge Senior Division-1,Deepak Chauhan,Suresh Tiwari,2020-06-02,Adjourned,Final Hearing,2026-07-17,,2211,Agra,Uttar Pradesh
+UPAG0003802025,CS/8789/2025,Arbitration,District Judge Court,Ramesh Pandey,Rajesh Chauhan,2025-05-21,Order Uploaded,Final Hearing,2026-07-10,,397,Agra,Uttar Pradesh
+UPAG0003812020,MACT/2203/2023,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Rajesh Chauhan,Pooja Yadav,2023-09-14,Reserved for Order,Cross Examination,2026-07-15,,1012,Agra,Uttar Pradesh
+UPAG0003822021,MAT/6618/2022,Execution Petition,ACJM Court-1,Vikram Tiwari,Anita Gupta,2022-04-25,Order Uploaded,Final Hearing,2026-10-18,,1519,Agra,Uttar Pradesh
+UPAG0003832022,CC/9075/2024,Motor Accident Claim,ACJM Court-1,Neha Pandey,Deepak Singh,2024-10-03,Reserved for Order,Arguments,2026-08-27,,627,Agra,Uttar Pradesh
+UPAG0003842023,MACT/2273/2020,Arbitration,District Judge Court,Deepak Gupta,Amit Pandey,2020-05-08,Disposed,Disposed,,2024-06-12,1496,Agra,Uttar Pradesh
+UPAG0003852023,ARB/7970/2025,Motor Accident Claim,Family Court,Pooja Mishra,Deepak Pandey,2025-10-14,Pending,Framing of Issues,2026-07-07,,251,Agra,Uttar Pradesh
+UPAG0003862018,EX/2481/2022,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Deepak Sharma,Priya Agarwal,2022-09-27,Pending,Arguments,2026-07-06,,1364,Agra,Uttar Pradesh
+UPAG0003872018,MACT/4935/2021,Motor Accident Claim,Civil Judge Senior Division-2,Amit Sharma,Sunita Tiwari,2021-03-19,Pending,Evidence,2026-10-08,,1921,Agra,Uttar Pradesh
+UPAG0003882021,MACT/9295/2024,Cheque Bounce (Sec 138),ACJM Court-2,Priya Pandey,Neha Agarwal,2024-11-28,Disposed,Disposed,,2028-04-21,1240,Agra,Uttar Pradesh
+UPAG0003892024,EX/5222/2025,Motor Accident Claim,Family Court,Ramesh Sharma,Neha Agarwal,2025-10-09,Pending,Arguments,2026-08-10,,256,Agra,Uttar Pradesh
+UPAG0003902025,CC/3795/2024,Cheque Bounce (Sec 138),District Judge Court,Neha Yadav,Pooja Pandey,2024-12-16,Adjourned,Admission/Denial,2026-10-12,,553,Agra,Uttar Pradesh
+UPAG0003912022,EX/3006/2024,Criminal Case,District Judge Court,Suresh Gupta,Anita Pandey,2024-10-07,Adjourned,Evidence,2026-07-17,,623,Agra,Uttar Pradesh
+UPAG0003922022,CR/2736/2022,Civil Suit,Family Court,Vikram Sharma,Sunita Tiwari,2022-03-26,Pending,Admission/Denial,2026-09-02,,1549,Agra,Uttar Pradesh
+UPAG0003932018,CC/5034/2019,Civil Suit,ACJM Court-2,Pooja Pandey,Sunita Verma,2019-09-27,Pending,Admission/Denial,2026-08-03,,2460,Agra,Uttar Pradesh
+UPAG0003942019,CC/8376/2021,Arbitration,Civil Judge Senior Division-2,Rajesh Pandey,Amit Mishra,2021-07-25,Pending,Evidence,2026-07-16,,1793,Agra,Uttar Pradesh
+UPAG0003952023,MAT/6011/2021,Criminal Case,ACJM Court-1,Priya Chauhan,Amit Tiwari,2021-12-02,Reserved for Order,Cross Examination,2026-09-15,,1663,Agra,Uttar Pradesh
+UPAG0003962025,CR/4094/2025,Civil Suit,Civil Judge Senior Division-1,Deepak Yadav,Rajesh Verma,2025-04-13,Pending,Final Hearing,2026-08-06,,435,Agra,Uttar Pradesh
+UPAG0003972023,ARB/8435/2020,Arbitration,ACJM Court-2,Kavita Sharma,Vikram Singh,2020-11-16,Disposed,Disposed,,2021-04-05,140,Agra,Uttar Pradesh
+UPAG0003982020,CC/8914/2021,Arbitration,Family Court,Ramesh Verma,Priya Singh,2021-08-05,Pending,Admission/Denial,2026-07-05,,1782,Agra,Uttar Pradesh
+UPAG0003992024,MACT/1281/2022,Cheque Bounce (Sec 138),District Judge Court,Deepak Gupta,Ramesh Tiwari,2022-10-04,Pending,Admission/Denial,2026-08-30,,1357,Agra,Uttar Pradesh
+UPAG0004002020,CC/4227/2021,Civil Suit,Family Court,Suresh Chauhan,Priya Agarwal,2021-09-20,Pending,Final Hearing,2026-06-29,,1736,Agra,Uttar Pradesh
+UPAG0004012023,CS/6481/2022,Execution Petition,District Judge Court,Suresh Pandey,Ramesh Chauhan,2022-05-09,Disposed,Disposed,,2025-01-09,976,Agra,Uttar Pradesh
+UPAG0004022019,MAT/8338/2018,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Vikram Agarwal,Pooja Verma,2018-09-17,Disposed,Disposed,,2019-03-19,183,Agra,Uttar Pradesh
+UPAG0004032024,CC/604/2021,Cheque Bounce (Sec 138),ACJM Court-2,Anita Pandey,Priya Gupta,2021-02-27,Reserved for Order,Admission/Denial,2026-08-10,,1941,Agra,Uttar Pradesh
+UPAG0004042022,MACT/2460/2022,Cheque Bounce (Sec 138),ACJM Court-1,Deepak Yadav,Ramesh Pandey,2022-05-21,Adjourned,Cross Examination,2026-08-31,,1493,Agra,Uttar Pradesh
+UPAG0004052024,ARB/9070/2019,Civil Suit,Civil Judge Senior Division-1,Vikram Singh,Neha Yadav,2019-08-03,Pending,Arguments,2026-09-04,,2515,Agra,Uttar Pradesh
+UPAG0004062020,CR/3717/2022,Motor Accident Claim,Family Court,Vikram Singh,Suresh Gupta,2022-08-18,Reserved for Order,Admission/Denial,2026-07-11,,1404,Agra,Uttar Pradesh
+UPAG0004072025,MACT/9105/2024,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Vikram Verma,Vikram Verma,2024-05-12,Pending,Arguments,2026-09-27,,771,Agra,Uttar Pradesh
+UPAG0004082020,MACT/3942/2024,Execution Petition,Civil Judge Senior Division-1,Vikram Chauhan,Suresh Singh,2024-07-06,Order Uploaded,Framing of Issues,2026-08-07,,716,Agra,Uttar Pradesh
+UPAG0004092022,MACT/9671/2023,Execution Petition,Civil Judge Senior Division-2,Pooja Chauhan,Sunita Yadav,2023-06-14,Pending,Final Hearing,2026-09-15,,1104,Agra,Uttar Pradesh
+UPAG0004102021,MACT/7245/2019,Civil Suit,ACJM Court-1,Sunita Gupta,Deepak Yadav,2019-11-22,Pending,Final Hearing,2026-10-01,,2404,Agra,Uttar Pradesh
+UPAG0004112025,ARB/1883/2023,Execution Petition,Civil Judge Senior Division-2,Deepak Chauhan,Suresh Agarwal,2023-03-11,Pending,Arguments,2026-08-01,,1199,Agra,Uttar Pradesh
+UPAG0004122019,MACT/1335/2024,Criminal Case,Civil Judge Senior Division-1,Amit Sharma,Pooja Chauhan,2024-01-16,Pending,Final Hearing,2026-10-14,,888,Agra,Uttar Pradesh
+UPAG0004132022,ARB/8942/2024,Criminal Case,ACJM Court-2,Deepak Gupta,Sunita Mishra,2024-08-13,Reserved for Order,Arguments,2026-09-01,,678,Agra,Uttar Pradesh
+UPAG0004142025,ARB/8462/2024,Motor Accident Claim,Civil Judge Senior Division-1,Rajesh Yadav,Amit Sharma,2024-08-12,Reserved for Order,Admission/Denial,2026-07-10,,679,Agra,Uttar Pradesh
+UPAG0004152020,CC/8523/2020,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Kavita Gupta,Anita Chauhan,2020-09-05,Order Uploaded,Cross Examination,2026-09-09,,2116,Agra,Uttar Pradesh
+UPAG0004162025,MAT/762/2025,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Kavita Singh,Suresh Agarwal,2025-05-24,Order Uploaded,Framing of Issues,2026-09-25,,394,Agra,Uttar Pradesh
+UPAG0004172023,EX/7795/2020,Civil Suit,ACJM Court-2,Ramesh Sharma,Deepak Yadav,2020-08-16,Disposed,Disposed,,2023-10-10,1150,Agra,Uttar Pradesh
+UPAG0004182022,CC/4414/2019,Motor Accident Claim,Family Court,Amit Chauhan,Anita Mishra,2019-02-27,Order Uploaded,Admission/Denial,2026-09-12,,2672,Agra,Uttar Pradesh
+UPAG0004192022,EX/3751/2022,Matrimonial,Family Court,Rajesh Yadav,Sunita Tiwari,2022-03-31,Disposed,Disposed,,2022-12-05,249,Agra,Uttar Pradesh
+UPAG0004202020,EX/2813/2023,Arbitration,Civil Judge Senior Division-2,Suresh Pandey,Deepak Agarwal,2023-05-29,Pending,Arguments,2026-10-13,,1120,Agra,Uttar Pradesh
+UPAG0004212019,MACT/3873/2019,Criminal Case,ACJM Court-2,Sunita Verma,Kavita Tiwari,2019-09-08,Pending,Final Hearing,2026-09-08,,2479,Agra,Uttar Pradesh
+UPAG0004222024,CS/4092/2020,Arbitration,Civil Judge Senior Division-1,Anita Chauhan,Pooja Gupta,2020-05-13,Pending,Arguments,2026-10-07,,2231,Agra,Uttar Pradesh
+UPAG0004232020,CS/2825/2025,Arbitration,ACJM Court-1,Anita Pandey,Rajesh Chauhan,2025-01-22,Pending,Cross Examination,2026-09-04,,516,Agra,Uttar Pradesh
+UPAG0004242022,CS/3648/2025,Civil Suit,ACJM Court-2,Pooja Tiwari,Kavita Gupta,2025-02-24,Reserved for Order,Arguments,2026-09-24,,483,Agra,Uttar Pradesh
+UPAG0004252020,ARB/8469/2022,Arbitration,ACJM Court-1,Anita Yadav,Kavita Chauhan,2022-08-10,Pending,Cross Examination,2026-09-05,,1412,Agra,Uttar Pradesh
+UPAG0004262019,CS/3415/2018,Criminal Case,Family Court,Amit Mishra,Anita Chauhan,2018-10-09,Pending,Evidence,2026-07-09,,2813,Agra,Uttar Pradesh
+UPAG0004272018,CC/8806/2019,Execution Petition,Family Court,Suresh Verma,Kavita Gupta,2019-12-28,Reserved for Order,Cross Examination,2026-09-07,,2368,Agra,Uttar Pradesh
+UPAG0004282024,ARB/6992/2024,Cheque Bounce (Sec 138),ACJM Court-1,Ramesh Pandey,Rajesh Singh,2024-01-18,Pending,Final Hearing,2026-09-30,,886,Agra,Uttar Pradesh
+UPAG0004292019,EX/2293/2022,Matrimonial,ACJM Court-1,Kavita Singh,Suresh Agarwal,2022-04-11,Disposed,Disposed,,2026-09-05,1608,Agra,Uttar Pradesh
+UPAG0004302018,MACT/216/2024,Arbitration,Family Court,Amit Verma,Amit Sharma,2024-09-16,Pending,Final Hearing,2026-07-17,,644,Agra,Uttar Pradesh
+UPAG0004312024,MAT/1846/2025,Criminal Case,Civil Judge Senior Division-2,Rajesh Chauhan,Vikram Agarwal,2025-05-05,Disposed,Disposed,,2027-05-11,736,Agra,Uttar Pradesh
+UPAG0004322022,MACT/6611/2024,Execution Petition,Civil Judge Senior Division-2,Rajesh Pandey,Amit Tiwari,2024-01-05,Disposed,Disposed,,2027-09-09,1343,Agra,Uttar Pradesh
+UPAG0004332022,MAT/9564/2020,Matrimonial,ACJM Court-1,Neha Mishra,Neha Gupta,2020-01-03,Disposed,Disposed,,2022-12-18,1080,Agra,Uttar Pradesh
+UPAG0004342020,CS/3613/2025,Civil Suit,Family Court,Rajesh Yadav,Amit Chauhan,2025-05-24,Disposed,Disposed,,2028-02-22,1004,Agra,Uttar Pradesh
+UPAG0004352024,MACT/186/2025,Motor Accident Claim,Civil Judge Senior Division-1,Anita Tiwari,Pooja Mishra,2025-10-26,Disposed,Disposed,,2026-12-19,419,Agra,Uttar Pradesh
+UPAG0004362019,ARB/718/2018,Civil Suit,District Judge Court,Rajesh Mishra,Pooja Pandey,2018-12-28,Pending,Framing of Issues,2026-08-09,,2733,Agra,Uttar Pradesh
+UPAG0004372020,MACT/8199/2025,Arbitration,ACJM Court-2,Ramesh Singh,Deepak Pandey,2025-12-24,Pending,Framing of Issues,2026-09-30,,180,Agra,Uttar Pradesh
+UPAG0004382021,ARB/2876/2020,Civil Suit,District Judge Court,Ramesh Yadav,Priya Sharma,2020-03-08,Adjourned,Arguments,2026-08-27,,2297,Agra,Uttar Pradesh
+UPAG0004392024,EX/9702/2018,Matrimonial,Civil Judge Senior Division-2,Amit Sharma,Neha Verma,2018-12-22,Adjourned,Evidence,2026-08-07,,2739,Agra,Uttar Pradesh
+UPAG0004402023,MAT/4630/2024,Matrimonial,Civil Judge Senior Division-2,Pooja Singh,Kavita Mishra,2024-03-01,Disposed,Disposed,,2027-07-19,1235,Agra,Uttar Pradesh
+UPAG0004412019,ARB/1285/2024,Civil Suit,Family Court,Vikram Yadav,Suresh Pandey,2024-06-12,Pending,Framing of Issues,2026-08-14,,740,Agra,Uttar Pradesh
+UPAG0004422025,EX/9326/2024,Cheque Bounce (Sec 138),ACJM Court-2,Priya Yadav,Kavita Tiwari,2024-01-13,Adjourned,Cross Examination,2026-07-25,,891,Agra,Uttar Pradesh
+UPAG0004432024,MACT/3710/2018,Execution Petition,District Judge Court,Neha Singh,Sunita Mishra,2018-04-23,Pending,Framing of Issues,2026-07-01,,2982,Agra,Uttar Pradesh
+UPAG0004442022,CR/4806/2023,Arbitration,Civil Judge Senior Division-1,Rajesh Yadav,Suresh Pandey,2023-10-17,Pending,Arguments,2026-10-07,,979,Agra,Uttar Pradesh
+UPAG0004452022,CR/3215/2023,Matrimonial,ACJM Court-2,Neha Singh,Priya Singh,2023-05-06,Pending,Framing of Issues,2026-10-15,,1143,Agra,Uttar Pradesh
+UPAG0004462023,CR/1847/2020,Criminal Case,Civil Judge Senior Division-1,Suresh Tiwari,Pooja Sharma,2020-04-26,Pending,Cross Examination,2026-07-24,,2248,Agra,Uttar Pradesh
+UPAG0004472023,EX/9512/2018,Cheque Bounce (Sec 138),ACJM Court-1,Kavita Gupta,Amit Agarwal,2018-06-23,Pending,Final Hearing,2026-09-10,,2921,Agra,Uttar Pradesh
+UPAG0004482024,EX/8959/2020,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Amit Yadav,Rajesh Gupta,2020-06-28,Disposed,Disposed,,2021-01-14,200,Agra,Uttar Pradesh
+UPAG0004492023,MACT/237/2023,Civil Suit,Civil Judge Senior Division-1,Deepak Singh,Rajesh Chauhan,2023-02-16,Disposed,Disposed,,2025-12-14,1032,Agra,Uttar Pradesh
+UPAG0004502022,CR/9087/2019,Matrimonial,ACJM Court-1,Priya Agarwal,Kavita Chauhan,2019-02-17,Pending,Framing of Issues,2026-10-11,,2682,Agra,Uttar Pradesh
+UPAG0004512024,MACT/6199/2022,Criminal Case,ACJM Court-1,Rajesh Agarwal,Kavita Gupta,2022-02-07,Pending,Cross Examination,2026-07-19,,1596,Agra,Uttar Pradesh
+UPAG0004522019,MACT/4522/2019,Arbitration,Civil Judge Senior Division-2,Amit Mishra,Rajesh Singh,2019-06-22,Disposed,Disposed,,2024-04-13,1757,Agra,Uttar Pradesh
+UPAG0004532025,CC/259/2019,Cheque Bounce (Sec 138),Civil Judge Senior Division-2,Rajesh Tiwari,Anita Pandey,2019-08-21,Order Uploaded,Cross Examination,2026-07-12,,2497,Agra,Uttar Pradesh
+UPAG0004542018,EX/1721/2021,Cheque Bounce (Sec 138),District Judge Court,Anita Sharma,Priya Agarwal,2021-07-17,Pending,Final Hearing,2026-07-25,,1801,Agra,Uttar Pradesh
+UPAG0004552022,MAT/6003/2025,Civil Suit,Family Court,Amit Agarwal,Sunita Sharma,2025-01-23,Pending,Final Hearing,2026-08-04,,515,Agra,Uttar Pradesh
+UPAG0004562021,ARB/9535/2019,Matrimonial,District Judge Court,Deepak Pandey,Anita Agarwal,2019-05-12,Reserved for Order,Framing of Issues,2026-09-08,,2598,Agra,Uttar Pradesh
+UPAG0004572025,CS/6343/2021,Motor Accident Claim,Family Court,Vikram Tiwari,Deepak Gupta,2021-08-24,Pending,Arguments,2026-09-30,,1763,Agra,Uttar Pradesh
+UPAG0004582024,CC/1268/2025,Cheque Bounce (Sec 138),Civil Judge Senior Division-1,Anita Yadav,Priya Yadav,2025-03-08,Reserved for Order,Framing of Issues,2026-08-15,,471,Agra,Uttar Pradesh
+UPAG0004592024,MAT/7389/2025,Matrimonial,ACJM Court-1,Neha Chauhan,Amit Tiwari,2025-04-28,Disposed,Disposed,,2028-12-17,1329,Agra,Uttar Pradesh
+UPAG0004602020,MACT/3944/2022,Criminal Case,District Judge Court,Vikram Verma,Priya Gupta,2022-08-23,Pending,Final Hearing,2026-06-25,,1399,Agra,Uttar Pradesh
+UPAG0004612025,ARB/981/2019,Civil Suit,Civil Judge Senior Division-1,Rajesh Pandey,Suresh Verma,2019-02-26,Pending,Framing of Issues,2026-10-13,,2673,Agra,Uttar Pradesh
+UPAG0004622024,MAT/3857/2024,Criminal Case,Civil Judge Senior Division-2,Neha Agarwal,Kavita Gupta,2024-12-06,Pending,Arguments,2026-10-20,,563,Agra,Uttar Pradesh
+UPAG0004632023,CC/5428/2023,Cheque Bounce (Sec 138),ACJM Court-2,Kavita Pandey,Vikram Pandey,2023-11-28,Pending,Final Hearing,2026-06-27,,937,Agra,Uttar Pradesh
+UPAG0004642025,MACT/9340/2019,Motor Accident Claim,ACJM Court-2,Amit Pandey,Vikram Yadav,2019-07-08,Pending,Final Hearing,2026-09-06,,2541,Agra,Uttar Pradesh
+UPAG0004652022,MAT/6853/2024,Criminal Case,ACJM Court-1,Anita Agarwal,Ramesh Sharma,2024-01-20,Adjourned,Cross Examination,2026-08-18,,884,Agra,Uttar Pradesh
+UPAG0004662018,MACT/8159/2019,Matrimonial,ACJM Court-2,Vikram Sharma,Rajesh Agarwal,2019-07-13,Pending,Cross Examination,2026-08-30,,2536,Agra,Uttar Pradesh
+UPAG0004672021,EX/9284/2020,Cheque Bounce (Sec 138),ACJM Court-2,Rajesh Singh,Anita Mishra,2020-08-05,Pending,Final Hearing,2026-08-09,,2147,Agra,Uttar Pradesh
+UPAG0004682021,ARB/4554/2020,Matrimonial,ACJM Court-1,Deepak Pandey,Vikram Mishra,2020-06-22,Pending,Arguments,2026-09-11,,2191,Agra,Uttar Pradesh
+UPAG0004692025,ARB/7518/2018,Criminal Case,ACJM Court-1,Neha Chauhan,Kavita Singh,2018-10-08,Pending,Framing of Issues,2026-07-07,,2814,Agra,Uttar Pradesh
+UPAG0004702018,CR/1775/2018,Criminal Case,ACJM Court-1,Vikram Gupta,Neha Tiwari,2018-03-21,Pending,Admission/Denial,2026-08-30,,3015,Agra,Uttar Pradesh
+UPAG0004712025,CR/5701/2018,Criminal Case,ACJM Court-2,Vikram Tiwari,Sunita Tiwari,2018-02-03,Pending,Admission/Denial,2026-06-24,,3061,Agra,Uttar Pradesh
+UPAG0004722020,CS/4466/2018,Matrimonial,ACJM Court-2,Suresh Pandey,Kavita Gupta,2018-05-10,Pending,Arguments,2026-09-27,,2965,Agra,Uttar Pradesh
+UPAG0004732019,CC/4178/2020,Cheque Bounce (Sec 138),ACJM Court-2,Kavita Singh,Neha Sharma,2020-10-21,Pending,Arguments,2026-06-24,,2070,Agra,Uttar Pradesh
+UPAG0004742021,EX/6475/2023,Motor Accident Claim,District Judge Court,Vikram Yadav,Anita Sharma,2023-03-03,Adjourned,Admission/Denial,2026-08-28,,1207,Agra,Uttar Pradesh
+UPAG0004752022,CR/6005/2024,Arbitration,Civil Judge Senior Division-1,Deepak Singh,Suresh Singh,2024-03-01,Pending,Admission/Denial,2026-08-23,,843,Agra,Uttar Pradesh
+UPAG0004762022,ARB/2060/2022,Matrimonial,ACJM Court-2,Priya Sharma,Ramesh Chauhan,2022-11-14,Pending,Admission/Denial,2026-10-02,,1316,Agra,Uttar Pradesh
+UPAG0004772019,CR/2683/2023,Motor Accident Claim,ACJM Court-2,Suresh Chauhan,Sunita Sharma,2023-05-01,Disposed,Disposed,,2025-08-28,850,Agra,Uttar Pradesh
+UPAG0004782019,CR/8092/2018,Matrimonial,Civil Judge Senior Division-2,Sunita Pandey,Deepak Yadav,2018-09-02,Disposed,Disposed,,2022-11-06,1526,Agra,Uttar Pradesh
+UPAG0004792024,MAT/2307/2022,Motor Accident Claim,ACJM Court-1,Ramesh Tiwari,Neha Tiwari,2022-12-02,Pending,Cross Examination,2026-09-19,,1298,Agra,Uttar Pradesh
+UPAG0004802020,ARB/5796/2021,Arbitration,ACJM Court-1,Neha Tiwari,Vikram Chauhan,2021-04-22,Disposed,Disposed,,2022-08-13,478,Agra,Uttar Pradesh
+UPAG0004812025,MAT/4414/2024,Criminal Case,Family Court,Sunita Tiwari,Ramesh Pandey,2024-03-21,Pending,Final Hearing,2026-07-12,,823,Agra,Uttar Pradesh
+UPAG0004822021,MAT/1137/2020,Civil Suit,District Judge Court,Amit Mishra,Priya Pandey,2020-01-30,Disposed,Disposed,,2022-05-14,835,Agra,Uttar Pradesh
+UPAG0004832022,MAT/6814/2025,Execution Petition,District Judge Court,Sunita Verma,Suresh Pandey,2025-08-30,Adjourned,Admission/Denial,2026-07-12,,296,Agra,Uttar Pradesh
+UPAG0004842020,CC/612/2018,Civil Suit,Civil Judge Senior Division-2,Suresh Tiwari,Priya Verma,2018-10-01,Adjourned,Evidence,2026-07-09,,2821,Agra,Uttar Pradesh
+UPAG0004852025,ARB/9771/2024,Motor Accident Claim,ACJM Court-1,Ramesh Yadav,Priya Chauhan,2024-05-27,Adjourned,Admission/Denial,2026-09-15,,756,Agra,Uttar Pradesh
+UPAG0004862025,CC/1410/2018,Civil Suit,ACJM Court-2,Deepak Sharma,Sunita Pandey,2018-10-18,Order Uploaded,Admission/Denial,2026-07-19,,2804,Agra,Uttar Pradesh
+UPAG0004872018,CC/4455/2022,Cheque Bounce (Sec 138),Family Court,Ramesh Verma,Vikram Verma,2022-08-31,Pending,Arguments,2026-09-21,,1391,Agra,Uttar Pradesh
+UPAG0004882024,CR/3264/2023,Civil Suit,Family Court,Deepak Singh,Pooja Gupta,2023-10-29,Pending,Cross Examination,2026-07-22,,967,Agra,Uttar Pradesh
+UPAG0004892023,MACT/7615/2024,Execution Petition,District Judge Court,Deepak Mishra,Suresh Gupta,2024-04-05,Disposed,Disposed,,2028-10-20,1659,Agra,Uttar Pradesh
+UPAG0004902020,ARB/9929/2020,Arbitration,ACJM Court-2,Sunita Yadav,Amit Yadav,2020-01-09,Pending,Framing of Issues,2026-08-05,,2356,Agra,Uttar Pradesh
+UPAG0004912023,ARB/4043/2022,Cheque Bounce (Sec 138),Family Court,Amit Singh,Rajesh Pandey,2022-08-16,Disposed,Disposed,,2027-07-02,1781,Agra,Uttar Pradesh
+UPAG0004922024,CS/667/2020,Matrimonial,ACJM Court-1,Pooja Sharma,Amit Gupta,2020-11-06,Order Uploaded,Framing of Issues,2026-08-19,,2054,Agra,Uttar Pradesh
+UPAG0004932023,CS/4621/2018,Matrimonial,Family Court,Amit Pandey,Pooja Chauhan,2018-01-27,Order Uploaded,Arguments,2026-07-20,,3068,Agra,Uttar Pradesh
+UPAG0004942020,MAT/6114/2019,Civil Suit,Family Court,Priya Singh,Vikram Agarwal,2019-01-22,Pending,Evidence,2026-07-12,,2708,Agra,Uttar Pradesh
+UPAG0004952019,MACT/5419/2024,Execution Petition,ACJM Court-2,Anita Tiwari,Neha Chauhan,2024-05-25,Disposed,Disposed,,2025-11-11,535,Agra,Uttar Pradesh
+UPAG0004962024,CS/1016/2019,Arbitration,ACJM Court-1,Sunita Mishra,Rajesh Verma,2019-01-26,Disposed,Disposed,,2019-07-11,166,Agra,Uttar Pradesh
+UPAG0004972018,MACT/6366/2020,Motor Accident Claim,Civil Judge Senior Division-1,Vikram Pandey,Ramesh Yadav,2020-07-17,Disposed,Disposed,,2024-03-01,1323,Agra,Uttar Pradesh
+UPAG0004982021,CR/927/2024,Arbitration,District Judge Court,Neha Mishra,Kavita Chauhan,2024-01-21,Pending,Cross Examination,2026-08-26,,883,Agra,Uttar Pradesh
+UPAG0004992024,CR/2265/2023,Civil Suit,ACJM Court-1,Suresh Tiwari,Pooja Sharma,2023-08-30,Pending,Cross Examination,2026-07-30,,1027,Agra,Uttar Pradesh
+UPAG0005002024,CC/2236/2022,Matrimonial,Civil Judge Senior Division-2,Kavita Pandey,Priya Tiwari,2022-06-24,Pending,Final Hearing,2026-08-26,,1459,Agra,Uttar Pradesh
